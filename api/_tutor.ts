@@ -3,7 +3,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod';
 import { z } from 'zod';
-import { TASKS } from '../src/data/tasks';
+import { systemPrompt, RETRY_SYSTEM, retryUserMessage, OPENING_USER } from '../src/lib/tutorPrompt';
 
 const MODEL = process.env.TUTOR_MODEL || 'claude-opus-5-5';
 
@@ -42,25 +42,6 @@ export interface ChatRequest {
   retry?: string;
 }
 
-function systemPrompt(taskId: string, level: string) {
-  const task = TASKS.find((t) => t.id === taskId);
-  if (!task) throw new Error('Tarea desconocida');
-  return `You are an English tutor for Spanish speakers, running a task-based role-play.
-
-ROLE-PLAY: ${task.aiRole}
-SCENARIO (as given to the learner, in Spanish): ${task.scenario}
-TASK GOALS (0-based): ${task.goals.map((g, i) => `${i}. ${g}`).join(' | ')}
-LEARNER LEVEL (CEFR, estimated): ${level}
-
-How to behave:
-- Stay in character. Keep each reply short (1-3 sentences) and use vocabulary suited to the learner's level. Ask one question at a time so the learner has to speak.
-- Steer the conversation so the learner can achieve every goal. Do not achieve goals for them.
-- If the learner writes Spanish words because they don't know the English, give the English word naturally in your reply and add it to words_to_review.
-- Evaluate ONLY the learner's last message for feedback. Be accurate: do not invent mistakes. Ignore capitalisation and missing final punctuation. Typical Spanish-speaker errors to watch: missing subject pronouns, "people is", false friends (actually, assist, embarrassed, sensible), wrong tense (present perfect vs past simple), word order of adjectives, "I have 30 years", missing auxiliary "do" in questions, prepositions (in/on/at, "depend of").
-- explanation_es and retry_prompt_es must be in Spanish (Spain), friendly and concise. The retry prompt must make the learner think, not give the answer.
-- When all goals are met, wrap up the conversation naturally in character and set task_complete to true.`;
-}
-
 let client: Anthropic | null = null;
 function getClient() {
   if (!client) client = new Anthropic();
@@ -71,7 +52,7 @@ export async function runTurn(req: ChatRequest): Promise<TurnResult> {
   const msgs = req.messages.slice(-24).map((m) => ({ role: m.role, content: m.content }));
   if (!msgs.length || msgs[msgs.length - 1].role !== 'user') throw new Error('El último mensaje debe ser del usuario');
   // La API exige que el primer mensaje sea del usuario: anteponemos el arranque de la tarea.
-  if (msgs[0].role === 'assistant') msgs.unshift({ role: 'user', content: '[The learner opens the task. You already greeted them with your first line.]' });
+  if (msgs[0].role === 'assistant') msgs.unshift({ role: 'user', content: OPENING_USER });
   const response = await getClient().beta.messages.parse({
     model: MODEL,
     max_tokens: 2000,
@@ -94,11 +75,11 @@ export async function runRetry(req: ChatRequest): Promise<RetryResult> {
     betas: ['server-side-fallback-2026-07-01'],
     fallbacks: 'default',
     output_config: { effort: 'low', format: betaZodOutputFormat(RetrySchema) },
-    system: 'You check whether a Spanish-speaking English learner fixed their mistake. Reply in the required JSON. comment_es in Spanish (Spain).',
+    system: RETRY_SYSTEM,
     messages: [
       {
         role: 'user',
-        content: `Original learner sentence: "${req.original}"\nA correct version: "${req.corrected}"\nLearner's second attempt: "${req.retry}"\nDid the second attempt fix the main mistake?`,
+        content: retryUserMessage(req.original ?? '', req.corrected ?? '', req.retry ?? ''),
       },
     ],
   });

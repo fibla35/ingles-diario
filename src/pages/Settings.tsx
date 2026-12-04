@@ -2,12 +2,16 @@ import { useEffect, useState } from 'react';
 import { db, exportAll, importAll, setSetting } from '../lib/db';
 import { loadVoices, speak } from '../lib/speech';
 import { useSettings } from '../lib/util';
+import { useNavigate } from 'react-router-dom';
+import { IS_ARTIFACT, claudeUse, storage, type Downloads } from '../lib/platform';
 
 export default function SettingsPage() {
   const s = useSettings();
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [msg, setMsg] = useState<string | null>(null);
   const [code, setCode] = useState('');
+  const [confirmReset, setConfirmReset] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     void loadVoices().then(setVoices);
@@ -16,10 +20,21 @@ export default function SettingsPage() {
 
   const download = async () => {
     const json = await exportAll();
+    const filename = `ingles-diario-${new Date().toISOString().slice(0, 10)}.json`;
+    if (IS_ARTIFACT) {
+      const dl = await claudeUse<Downloads>('downloads');
+      if (!dl) return setMsg('Las descargas no están disponibles en esta vista.');
+      try {
+        await dl.save({ filename, data: json });
+      } catch {
+        setMsg('No se descargó la copia.');
+      }
+      return;
+    }
     const blob = new Blob([json], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `ingles-diario-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = filename;
     a.click();
     URL.revokeObjectURL(a.href);
   };
@@ -34,9 +49,12 @@ export default function SettingsPage() {
   };
 
   const resetAll = async () => {
-    if (!confirm('¿Borrar todo tu progreso? No se puede deshacer (salvo que tengas una copia).')) return;
+    if (!confirmReset) {
+      setConfirmReset(true);
+      return;
+    }
     await db.delete();
-    location.href = '/';
+    location.reload();
   };
 
   return (
@@ -90,25 +108,27 @@ export default function SettingsPage() {
         <button className="btn" onClick={() => speak('Hello! This is how I sound. Practice a little every day.')}>🔊 Probar voz</button>
       </div>
 
-      <div className="card stack">
+      {!IS_ARTIFACT && <div className="card stack">
         <h3>Conversación con IA</h3>
         <p className="small muted">Si la app está protegida con un código de acceso, escríbelo aquí. Lo da quien administra la app.</p>
         <div className="row">
           <input className="input" placeholder="Código de acceso" value={code} onChange={(e) => setCode(e.target.value)} />
           <button className="btn primary" onClick={() => { void setSetting('accessCode', code.trim()); setMsg('Código guardado.'); }}>Guardar</button>
         </div>
-      </div>
+      </div>}
 
       <div className="card stack">
         <h3>Tus datos</h3>
+        {storage.memoryOnly && <p className="small bad-text">Este navegador no permite guardar datos aquí: tu progreso se perderá al cerrar la página. Descarga una copia antes de salir.</p>}
         <p className="small muted">Tu progreso se guarda en este dispositivo. Haz una copia de vez en cuando o para pasarlo a otro dispositivo.</p>
         <button className="btn" onClick={download}>⬇️ Descargar copia de seguridad</button>
         <label className="btn">
           ⬆️ Restaurar copia
           <input type="file" accept="application/json" hidden onChange={(e) => e.target.files?.[0] && upload(e.target.files[0])} />
         </label>
-        <button className="btn" onClick={async () => { await setSetting('onboarded', false); location.href = '/bienvenida'; }}>Repetir prueba de nivel</button>
-        <button className="btn bad" onClick={resetAll}>Borrar todo mi progreso</button>
+        <button className="btn" onClick={async () => { await setSetting('onboarded', false); navigate('/bienvenida'); }}>Repetir prueba de nivel</button>
+        <button className="btn bad" onClick={resetAll}>{confirmReset ? 'Pulsa otra vez para borrarlo todo (no se puede deshacer)' : 'Borrar todo mi progreso'}</button>
+        {confirmReset && <button className="btn ghost" onClick={() => setConfirmReset(false)}>Cancelar</button>}
         {msg && <div className="small">{msg}</div>}
       </div>
 

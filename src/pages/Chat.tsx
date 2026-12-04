@@ -4,7 +4,7 @@ import { TASKS } from '../data/tasks';
 import { chatTurn, checkRetry, type TurnResult } from '../lib/api';
 import { bumpDay, db } from '../lib/db';
 import { estimatedLevel } from '../lib/daily';
-import { listen, speak, stopSpeaking, sttSupported, type Listener } from '../lib/speech';
+import { initDictation, listen, speak, stopSpeaking, type Listener } from '../lib/speech';
 import { addWordToSrs, lapseWord } from '../lib/srs';
 import { addCustomWord } from '../lib/words';
 import { lemmaOf, WORD_BY_ID } from '../lib/vocab';
@@ -23,6 +23,10 @@ export default function Chat() {
   const [history, setHistory] = useState<{ role: 'user' | 'assistant'; content: string }[]>(() => (task ? [{ role: 'assistant', content: task.opening }] : []));
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
+  const [micOk, setMicOk] = useState(false);
+  useEffect(() => {
+    void initDictation().then(setMicOk);
+  }, []);
   const [error, setError] = useState<string | null>(null);
   const [goalsMet, setGoalsMet] = useState<number[]>([]);
   const [complete, setComplete] = useState(false);
@@ -275,7 +279,7 @@ export default function Chat() {
               placeholder={retryMode ? 'Escribe tu frase corregida…' : 'Escribe en inglés… (si no sabes una palabra, ponla en español)'}
               disabled={busy}
             />
-            {sttSupported() && (
+            {micOk && (
               <button type="button" className={`btn ${listening ? 'bad' : ''}`} onClick={toggleMic} aria-label="Hablar" title="Hablar">
                 {listening ? '⏹' : '🎤'}
               </button>

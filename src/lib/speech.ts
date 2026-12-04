@@ -1,3 +1,4 @@
+import { IS_ARTIFACT, claudeUse, type Dictation } from './platform';
 // Voz: síntesis (TTS) y reconocimiento (STT) con las APIs del navegador. Sin coste.
 import { getSettings } from './db';
 
@@ -88,7 +89,38 @@ function getSR(): (new () => SR) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
+// En el artefacto, el micrófono del navegador está bloqueado: se usa la capacidad "dictation".
+let dictation: Dictation | null = null;
+let dictationReady: Promise<boolean> | null = null;
+let dictHandlers: { onText: (t: string, final: boolean) => void; onEnd: (err?: string) => void } | null = null;
+let dictFinal = '';
+
+export function initDictation(): Promise<boolean> {
+  if (!IS_ARTIFACT) return Promise.resolve(sttSupported());
+  if (!dictationReady) {
+    dictationReady = claudeUse<Dictation>('dictation').then((d) => {
+      dictation = d;
+      if (!d) return false;
+      d.onPartial(({ text }) => dictHandlers?.onText((dictFinal + ' ' + text).trim(), false));
+      d.onFinal(({ text }) => {
+        dictFinal = (dictFinal + ' ' + text).trim();
+        dictHandlers?.onText(dictFinal, true);
+      });
+      d.onState(({ state, reason }) => {
+        if (state === 'idle') {
+          const h = dictHandlers;
+          dictHandlers = null;
+          h?.onEnd(reason && !['stopped', 'viewer_stopped', 'hidden'].includes(reason) ? reason : undefined);
+        }
+      });
+      return true;
+    });
+  }
+  return dictationReady;
+}
+
 export function sttSupported() {
+  if (IS_ARTIFACT) return !!dictation;
   return typeof window !== 'undefined' && !!getSR();
 }
 
@@ -97,6 +129,23 @@ export interface Listener {
 }
 
 export async function listen(onText: (text: string, final: boolean) => void, onEnd: (err?: string) => void): Promise<Listener | null> {
+  if (IS_ARTIFACT) {
+    const d = dictation;
+    if (!d) return null;
+    // start() debe llamarse directamente desde el clic, sin nada esperado antes.
+    dictFinal = '';
+    dictHandlers = { onText, onEnd };
+    const started = d.start();
+    try {
+      await started;
+    } catch (e) {
+      dictHandlers = null;
+      const code = (e as { code?: string }).code;
+      onEnd(code === 'not_granted' ? 'permiso denegado' : code === 'dismissed' ? 'aborted' : (e as Error).message);
+      return null;
+    }
+    return { stop: () => void d.stop() };
+  }
   const Ctor = getSR();
   if (!Ctor) return null;
   const s = await getSettings();

@@ -1,6 +1,7 @@
 // Base de datos local (IndexedDB vía Dexie). Toda la progresión del usuario vive aquí.
 // Diseñada para poder sincronizarse en el futuro con un backend con cuentas.
 import Dexie, { type Table } from 'dexie';
+import { idbOverride } from './platform';
 import type { Card } from 'ts-fsrs';
 
 export type CardKind = 'recog' | 'prod';
@@ -87,7 +88,7 @@ class AppDB extends Dexie {
   settings!: Table<SettingRow, string>;
 
   constructor() {
-    super('ingles-diario');
+    super('ingles-diario', idbOverride.indexedDB ? { indexedDB: idbOverride.indexedDB, IDBKeyRange: idbOverride.IDBKeyRange } : undefined);
     this.version(1).stores({
       cards: 'id, wordId, due, state, suspended',
       reviews: '++id, cardId, wordId, reviewedAt',

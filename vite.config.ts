@@ -24,8 +24,14 @@ function devApi(): Plugin {
   };
 }
 
+const ARTIFACT = process.env.VITE_TARGET === 'artifact';
+
 export default defineConfig({
-  plugins: [
+  // Versión "artefacto": página estática con rutas relativas, sin service worker ni API propia.
+  base: ARTIFACT ? './' : '/',
+  resolve: ARTIFACT ? { alias: { 'virtual:pwa-register': '/src/stubs/pwa-register.ts' } } : undefined,
+  build: ARTIFACT ? { outDir: 'dist-artifact' } : undefined,
+  plugins: ARTIFACT ? [react()] : [
     react(),
     devApi(),
     VitePWA({
