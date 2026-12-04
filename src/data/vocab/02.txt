@@ -1,0 +1,352 @@
+player|n|jugador|He's a great player.|Es un gran jugador.
+art|n|arte|I love modern art.|Me encanta el arte moderno.
+behind|prep|detrás de|The garden is behind the house.|El jardín está detrás de la casa.
+building|n|edificio|It's a tall building.|Es un edificio alto.
+easy|adj|fácil|This test is easy.|Este examen es fácil.
+market|n|mercado|We buy fruit at the market.|Compramos fruta en el mercado.
+near|prep|cerca de|I live near the station.|Vivo cerca de la estación.
+plan|n|plan; planear (v)|What's the plan for tonight?|¿Cuál es el plan para esta noche?
+political|adj|político|It's a political problem.|Es un problema político.
+quite|adv|bastante|It's quite cold today.|Hoy hace bastante frío.
+six|num|seis|The shop opens at six.|La tienda abre a las seis.
+west|n|oeste|The sun sets in the west.|El sol se pone por el oeste.
+available|adj|disponible|Is this room available?|¿Está disponible esta habitación?
+education|n|educación, enseñanza|Education is important.|La educación es importante.
+final|adj|final, último|This is the final question.|Es la última pregunta.
+former|adj|antiguo, ex|My former boss called me.|Me llamó mi antiguo jefe.
+front|n|parte delantera; (in front of) delante de|I'll wait in front of the cinema.|Te espero delante del cine.
+kid|n|niño, crío|The kids are playing.|Los niños están jugando.
+list|n|lista|Make a shopping list.|Haz una lista de la compra.
+ready|adj|listo, preparado|Dinner is ready.|La cena está lista.
+sometimes|adv|a veces|Sometimes I cook.|A veces cocino.
+son|n|hijo|Their son is ten.|Su hijo tiene diez años.
+street|n|calle|I live on this street.|Vivo en esta calle.
+bring|v|traer|Bring your friends.|Trae a tus amigos.|brought
+college|n|universidad, escuela superior|He's in college.|Está en la universidad.
+current|adj|actual|What's your current job?|¿Cuál es tu trabajo actual?
+example|n|ejemplo|Can you give me an example?|¿Me puedes dar un ejemplo?
+experience|n|experiencia|Do you have experience?|¿Tienes experiencia?
+hear|v|oír|Can you hear me?|¿Me oyes?|heard
+meet|v|conocer (a alguien), quedar|Nice to meet you.|Encantado de conocerte.|met
+program|n|programa|It's a TV program.|Es un programa de televisión.
+type|n|tipo; escribir a máquina (v)|What type of car is it?|¿Qué tipo de coche es?
+baby|n|bebé|The baby is sleeping.|El bebé está durmiendo.
+chance|n|oportunidad; posibilidad|Give me a chance.|Dame una oportunidad.
+father|n|padre|My father is a teacher.|Mi padre es profesor.
+process|n|proceso|It's a slow process.|Es un proceso lento.
+song|n|canción|I love this song.|Me encanta esta canción.
+study|v|estudiar; estudio (n)|I study English every day.|Estudio inglés todos los días.
+word|n|palabra|What's the word for this?|¿Cómo se dice esto?
+across|prep|al otro lado de, a través de|The bank is across the street.|El banco está al otro lado de la calle.
+action|n|acción|We need action, not words.|Necesitamos acción, no palabras.
+clear|adj|claro|Is that clear?|¿Está claro?
+himself|pron|él mismo, se|He cut himself.|Se cortó.
+outside|adv|fuera|Let's eat outside.|Comamos fuera.
+self|n|uno mismo, el yo|Be your true self.|Sé tú mismo.
+student|n|estudiante|I'm a student.|Soy estudiante.
+board|n|tablero, pizarra; junta|Write it on the board.|Escríbelo en la pizarra.
+cost|v|costar; coste (n)|How much does it cost?|¿Cuánto cuesta?|cost
+cut|v|cortar; corte (n)|Cut the bread, please.|Corta el pan, por favor.|cut
+field|n|campo|Cows in the field.|Vacas en el campo.
+hold|v|sostener, agarrar; celebrar|Hold my hand.|Dame la mano.|held
+instead|adv|en su lugar, en vez de|Let's walk instead.|Vamos andando mejor.
+main|adj|principal|The main square.|La plaza principal.
+moment|n|momento|Just a moment, please.|Un momento, por favor.
+mother|n|madre|My mother is a nurse.|Mi madre es enfermera.
+road|n|carretera, calle|The road is closed.|La carretera está cortada.
+seem|v|parecer|You seem tired.|Pareces cansado.
+town|n|pueblo, ciudad pequeña|I grew up in a small town.|Crecí en un pueblo pequeño.
+department|n|departamento|The sales department.|El departamento de ventas.
+energy|n|energía|I have no energy today.|Hoy no tengo energía.
+fight|v|pelear, luchar; pelea (n)|Don't fight!|¡No os peleéis!|fought
+fine|adj|bien; multa (n)|I'm fine, thanks.|Estoy bien, gracias.
+force|n|fuerza|The force of the wind.|La fuerza del viento.
+issue|n|asunto, problema|That's not the issue.|Ese no es el problema.
+price|n|precio|What's the price?|¿Cuál es el precio?
+rest|n|descanso; resto|You need some rest.|Necesitas descansar.
+result|n|resultado|The results are good.|Los resultados son buenos.
+space|n|espacio|There's no space in the car.|No hay sitio en el coche.
+summer|n|verano|We go to the beach in summer.|En verano vamos a la playa.
+term|n|término; trimestre|The new term starts in September.|El nuevo trimestre empieza en septiembre.
+wife|n|esposa, mujer|This is my wife.|Esta es mi mujer.|wives
+beautiful|adj|precioso, hermoso|What a beautiful day!|¡Qué día tan bonito!
+date|n|fecha; cita|What's the date today?|¿A qué fecha estamos?
+kill|v|matar|Smoking can kill you.|Fumar puede matarte.
+land|n|tierra, terreno; aterrizar (v)|The plane landed safely.|El avión aterrizó sin problemas.
+miss|v|echar de menos; perder (tren)|I miss you.|Te echo de menos.
+project|n|proyecto|We're working on a new project.|Trabajamos en un proyecto nuevo.
+shot|n|disparo; tiro; foto|Nice shot!|¡Buen tiro!
+site|n|sitio, lugar; obra|A building site.|Una obra.
+strong|adj|fuerte|He's very strong.|Es muy fuerte.
+account|n|cuenta|I opened a bank account.|Abrí una cuenta bancaria.
+especially|adv|especialmente|I love fruit, especially apples.|Me encanta la fruta, sobre todo las manzanas.
+eye|n|ojo|She has blue eyes.|Tiene los ojos azules.
+parent|n|padre o madre; (parents) padres|My parents live in Toledo.|Mis padres viven en Toledo.
+period|n|periodo|A short period of time.|Un periodo corto de tiempo.
+position|n|posición; puesto|She applied for the position.|Solicitó el puesto.
+record|n|récord; registro; grabar (v)|She broke the world record.|Batió el récord mundial.
+similar|adj|parecido, similar|Our jobs are similar.|Nuestros trabajos son parecidos.
+total|n|total|The total is fifty euros.|El total son cincuenta euros.
+above|prep|encima de, por encima|The picture above the sofa.|El cuadro encima del sofá.
+club|n|club, discoteca|Are you a member of the club?|¿Eres socio del club?
+common|adj|común|It's a common mistake.|Es un error común.
+die|v|morir|The plant died.|La planta se murió.|died,dying
+film|n|película|Let's watch a film.|Veamos una película.
+happen|v|pasar, ocurrir|What happened?|¿Qué pasó?
+lead|v|liderar, llevar a|This road leads to the beach.|Esta carretera lleva a la playa.|led
+likely|adj|probable|It's likely to rain.|Es probable que llueva.
+military|adj|militar|Military service.|El servicio militar.
+perfect|adj|perfecto|Your English is perfect.|Tu inglés es perfecto.
+personal|adj|personal|It's a personal question.|Es una pregunta personal.
+security|n|seguridad|Security is checking bags.|Seguridad está revisando bolsos.
+share|v|compartir|Let's share a pizza.|Compartamos una pizza.
+TV|n|tele|What's on TV?|¿Qué echan en la tele?
+center|n|centro|The city center.|El centro de la ciudad.|centre
+county|n|condado|He lives in a rural county.|Vive en un condado rural.
+couple|n|pareja; (a couple of) un par de|A couple of days.|Un par de días.
+dead|adj|muerto|My phone is dead.|Mi móvil se ha quedado sin batería.
+English|n|inglés|I'm learning English.|Estoy aprendiendo inglés.
+industry|n|industria|The car industry.|La industria del automóvil.
+inside|adv|dentro|Let's go inside.|Entremos.
+online|adj|en línea, por internet|I buy clothes online.|Compro ropa por internet.
+private|adj|privado|This is a private beach.|Es una playa privada.
+return|v|volver; devolver|I'll return the book tomorrow.|Devolveré el libro mañana.
+sense|n|sentido|It makes sense.|Tiene sentido.
+star|n|estrella|Look at the stars.|Mira las estrellas.
+test|n|examen, prueba|I have a test tomorrow.|Mañana tengo un examen.
+view|n|vista; opinión|What a view!|¡Qué vistas!
+break|v|romper; descanso (n)|Let's take a break.|Hagamos un descanso.|broke,broken
+event|n|evento, acontecimiento|It's a big event.|Es un gran acontecimiento.
+middle|n|medio, centro|In the middle of the night.|En mitad de la noche.
+present|n|regalo; presente|This is a present for you.|Esto es un regalo para ti.
+sorry|adj|perdón, lo siento|I'm sorry I'm late.|Siento llegar tarde.
+train|n|tren; entrenar (v)|The train is late.|El tren va con retraso.
+wish|v|desear; deseo (n)|I wish I could fly.|Ojalá pudiera volar.
+answer|n|respuesta; contestar (v)|What's the answer?|¿Cuál es la respuesta?
+boy|n|chico, niño|The boy is playing.|El niño está jugando.
+design|n|diseño; diseñar (v)|I like the design.|Me gusta el diseño.
+finally|adv|por fin, finalmente|Finally, it's Friday!|¡Por fin es viernes!
+gold|n|oro|A gold ring.|Un anillo de oro.
+guess|v|adivinar, suponer|Guess who called!|¡Adivina quién llamó!
+interest|n|interés|I have no interest in football.|No me interesa el fútbol.
+king|n|rey|The king of Spain.|El rey de España.
+learn|v|aprender|I want to learn English.|Quiero aprender inglés.|learnt
+policy|n|política (norma)|It's company policy.|Es la política de la empresa.
+society|n|sociedad|Modern society.|La sociedad moderna.
+add|v|añadir, sumar|Add some salt.|Añade un poco de sal.
+alone|adj|solo|I live alone.|Vivo solo.
+average|adj|medio, normal; media (n)|The average age is thirty.|La edad media es treinta.
+bank|n|banco (dinero)|The bank closes at two.|El banco cierra a las dos.
+certain|adj|seguro; cierto|I'm certain he's right.|Estoy seguro de que tiene razón.
+church|n|iglesia|An old church.|Una iglesia antigua.
+east|n|este|The sun rises in the east.|El sol sale por el este.
+hot|adj|caliente; picante; (it's hot) hace calor|It's very hot today.|Hoy hace mucho calor.
+medical|adj|médico|Medical care is free.|La atención médica es gratuita.
+movie|n|película (EE. UU.)|Let's go to the movies.|Vamos al cine.
+original|adj|original|The original version.|La versión original.
+park|n|parque; aparcar (v)|Where can I park?|¿Dónde puedo aparcar?
+performance|n|actuación; rendimiento|A great performance.|Una gran actuación.
+press|v|pulsar, presionar; prensa (n)|Press the button.|Pulsa el botón.
+receive|v|recibir|Did you receive my email?|¿Recibiste mi correo?
+role|n|papel, función|She plays the main role.|Hace el papel principal.
+send|v|enviar, mandar|Send me a message.|Mándame un mensaje.|sent
+themselves|pron|ellos mismos, se|They enjoyed themselves.|Se lo pasaron bien.
+worth|adj|que vale; (be worth) merecer la pena|It's worth it.|Merece la pena.
+bill|n|factura, cuenta|Can we have the bill, please?|¿Nos trae la cuenta, por favor?
+cool|adj|fresco; guay|That's cool!|¡Qué guay!
+director|n|director|The film director.|El director de la película.
+exactly|adv|exactamente|Exactly!|¡Exacto!
+ground|n|suelo|It fell on the ground.|Se cayó al suelo.
+provide|v|proporcionar, ofrecer|We provide free wifi.|Ofrecemos wifi gratis.
+relationship|n|relación|They have a good relationship.|Tienen una buena relación.
+sound|n|sonido; sonar (v)|That sounds good.|Suena bien.
+source|n|fuente, origen|A source of energy.|Una fuente de energía.
+usually|adv|normalmente|I usually get up at seven.|Normalmente me levanto a las siete.
+value|n|valor|The value of the house.|El valor de la casa.
+evidence|n|pruebas (incontable)|There's no evidence.|No hay pruebas.
+follow|v|seguir|Follow me.|Sígueme.
+official|adj|oficial|The official language.|La lengua oficial.
+ok|int|vale, de acuerdo|OK, see you later.|Vale, hasta luego.|okay
+production|n|producción|Car production is up.|La producción de coches ha subido.
+rate|n|tasa, tarifa|The exchange rate.|El tipo de cambio.
+round|adj|redondo; ronda (n)|A round table.|Una mesa redonda.
+save|v|ahorrar; salvar; guardar|I'm saving money for a car.|Estoy ahorrando para un coche.
+stand|v|estar de pie; soportar|I can't stand the noise.|No soporto el ruido.|stood
+stuff|n|cosas (coloquial)|Take your stuff.|Coge tus cosas.
+tax|n|impuesto|Taxes are high here.|Aquí los impuestos son altos.
+whatever|pron|lo que sea|Whatever you want.|Lo que tú quieras.
+amount|n|cantidad|A large amount of money.|Una gran cantidad de dinero.
+blue|adj|azul|The sky is blue.|El cielo es azul.
+drive|v|conducir|Can you drive?|¿Sabes conducir?|drove,driven
+eat|v|comer|What do you want to eat?|¿Qué quieres comer?|ate,eaten
+fall|v|caer(se); otoño (n, EE. UU.)|Be careful, don't fall.|Ten cuidado, no te caigas.|fell,fallen
+fast|adj|rápido|He drives too fast.|Conduce demasiado rápido.
+federal|adj|federal|Federal law.|La ley federal.
+feeling|n|sentimiento, sensación|I have a bad feeling.|Tengo un mal presentimiento.
+green|adj|verde|Green tea.|Té verde.
+league|n|liga|The football league.|La liga de fútbol.
+management|n|gestión, dirección|Time management is key.|La gestión del tiempo es clave.
+match|n|partido; cerilla|Did you watch the match?|¿Viste el partido?
+model|n|modelo|The new model is cheaper.|El nuevo modelo es más barato.
+picture|n|foto, cuadro, imagen|Can I take a picture?|¿Puedo hacer una foto?
+size|n|talla, tamaño|What size are you?|¿Qué talla usas?
+step|n|paso; escalón|One step at a time.|Paso a paso.
+trust|v|confiar; confianza (n)|I trust you.|Confío en ti.
+central|adj|central, céntrico|A central location.|Una ubicación céntrica.
+forward|adv|hacia delante|Move forward, please.|Avancen, por favor.
+hey|int|oye, eh, hola|Hey, how are you?|Oye, ¿qué tal?
+key|n|llave; clave (adj)|Where are my keys?|¿Dónde están mis llaves?
+mom|n|mamá|Call your mom.|Llama a tu madre.|mum
+page|n|página|Turn to page ten.|Id a la página diez.
+range|n|gama, rango|A wide range of products.|Una amplia gama de productos.
+review|n|reseña; repasar (v)|The film got good reviews.|La película tuvo buenas críticas.
+science|n|ciencia|I love science.|Me encanta la ciencia.
+trade|n|comercio|International trade.|El comercio internacional.
+upon|prep|sobre, al (formal)|Once upon a time...|Érase una vez...
+various|adj|varios, diversos|For various reasons.|Por varias razones.
+attention|n|atención|Pay attention!|¡Presta atención!
+brother|n|hermano|I have one brother.|Tengo un hermano.
+cannot|aux|no poder|I cannot come.|No puedo ir.|can't
+character|n|personaje; carácter|The main character.|El personaje principal.
+chief|n|jefe|The police chief.|El jefe de policía.
+cup|n|taza; copa|A cup of coffee.|Una taza de café.
+football|n|fútbol|Do you like football?|¿Te gusta el fútbol?
+hate|v|odiar|I hate Mondays.|Odio los lunes.
+natural|adj|natural|It's natural to be nervous.|Es normal estar nervioso.
+property|n|propiedad, inmueble|Private property.|Propiedad privada.
+quality|n|calidad|High quality.|Alta calidad.
+style|n|estilo|I like your style.|Me gusta tu estilo.
+vote|v|votar; voto (n)|Did you vote?|¿Votaste?
+amazing|adj|increíble, alucinante|The view is amazing.|Las vistas son increíbles.
+blood|n|sangre|Blood test.|Análisis de sangre.
+complete|v|completar; completo (adj)|Complete the form.|Completa el formulario.
+dog|n|perro|I have a dog.|Tengo un perro.
+economic|adj|económico (de la economía)|The economic crisis.|La crisis económica.
+hell|n|infierno|It was hell.|Fue un infierno.
+involve|v|implicar, suponer|The job involves travelling.|El trabajo supone viajar.
+itself|pron|sí mismo, se (cosa)|The door closed by itself.|La puerta se cerró sola.
+language|n|idioma, lengua|How many languages do you speak?|¿Cuántos idiomas hablas?
+oil|n|aceite; petróleo|Olive oil.|Aceite de oliva.
+relate|v|relacionar; identificarse|I can relate to that.|Me siento identificado con eso.
+serious|adj|serio, grave|Are you serious?|¿Lo dices en serio?
+stage|n|escenario; etapa|At this stage.|En esta etapa.
+title|n|título|What's the title of the book?|¿Cuál es el título del libro?
+article|n|artículo|I read an article about it.|Leí un artículo sobre eso.
+attack|n|ataque; atacar (v)|A heart attack.|Un ataque al corazón.
+born|adj|nacido; (be born) nacer|I was born in 1990.|Nací en 1990.
+decide|v|decidir|I can't decide.|No me decido.
+decision|n|decisión|It's your decision.|Es tu decisión.
+enjoy|v|disfrutar|Enjoy your meal!|¡Que aproveche!
+entire|adj|entero|The entire day.|El día entero.
+perhaps|adv|quizás|Perhaps you're right.|Quizás tengas razón.
+poor|adj|pobre|A poor country.|Un país pobre.
+release|v|lanzar, publicar, liberar|The film was released in May.|La película se estrenó en mayo.
+situation|n|situación|It's a difficult situation.|Es una situación difícil.
+technology|n|tecnología|New technology.|Nueva tecnología.
+website|n|página web|Visit our website.|Visita nuestra web.
+write|v|escribir|Write your name here.|Escribe tu nombre aquí.|wrote,written
+choice|n|elección, opción|You have no choice.|No tienes elección.
+code|n|código|What's the code?|¿Cuál es el código?
+consider|v|considerar|Consider the options.|Considera las opciones.
+continue|v|continuar, seguir|Please continue.|Continúa, por favor.
+council|n|ayuntamiento, consejo|The city council.|El ayuntamiento.
+cover|v|cubrir; portada (n)|Cover the pot.|Tapa la olla.
+currently|adv|actualmente|I'm currently unemployed.|Actualmente estoy en paro.
+door|n|puerta|Close the door.|Cierra la puerta.
+election|n|elecciones|The general election.|Las elecciones generales.
+European|adj|europeo|The European Union.|La Unión Europea.
+financial|adj|financiero|Financial problems.|Problemas económicos.
+foreign|adj|extranjero|A foreign language.|Un idioma extranjero.
+hair|n|pelo|She has long hair.|Tiene el pelo largo.
+increase|v|aumentar; aumento (n)|Prices increased.|Los precios subieron.
+legal|adj|legal|Is it legal?|¿Es legal?
+pick|v|elegir; (pick up) recoger|I'll pick you up at eight.|Te recojo a las ocho.
+race|n|carrera; raza|He won the race.|Ganó la carrera.
+seven|num|siete|Seven days a week.|Siete días a la semana.
+sign|n|señal, cartel; firmar (v)|Sign here, please.|Firme aquí, por favor.
+simple|adj|sencillo|It's very simple.|Es muy sencillo.
+simply|adv|simplemente|It's simply the best.|Es simplemente lo mejor.
+staff|n|personal, plantilla|The staff are friendly.|El personal es amable.
+super|adj|súper, genial|That's super!|¡Genial!
+union|n|unión; sindicato|A trade union.|Un sindicato.
+walk|v|caminar, pasear; paseo (n)|Let's go for a walk.|Vamos a dar un paseo.
+bed|n|cama|I'm going to bed.|Me voy a la cama.
+begin|v|empezar|Let's begin.|Empecemos.|began,begun
+build|v|construir|They built a new school.|Construyeron un colegio nuevo.|built
+career|n|carrera profesional|She has a great career.|Tiene una gran carrera profesional.
+crazy|adj|loco|You're crazy!|¡Estás loco!
+daily|adj|diario|Daily exercise.|Ejercicio diario.
+daughter|n|hija|My daughter is six.|Mi hija tiene seis años.
+difficult|adj|difícil|English is not difficult.|El inglés no es difícil.
+figure|n|cifra; figura; (figure out) entender|I can't figure it out.|No consigo entenderlo.
+hospital|n|hospital|She's in hospital.|Está en el hospital.
+loss|n|pérdida|Weight loss.|Pérdida de peso.
+modern|adj|moderno|A modern kitchen.|Una cocina moderna.
+paper|n|papel; periódico|A piece of paper.|Una hoja de papel.
+popular|adj|popular|It's a popular restaurant.|Es un restaurante popular.
+publish|v|publicar|She published a book.|Publicó un libro.
+safe|adj|seguro (sin peligro)|Is it safe here?|¿Es seguro aquí?
+version|n|versión|The new version.|La nueva versión.
+voice|n|voz|She has a beautiful voice.|Tiene una voz preciosa.
+whose|pron|de quién, cuyo|Whose phone is this?|¿De quién es este móvil?
+writing|n|escritura|Her writing is clear.|Su letra es clara.
+army|n|ejército|He joined the army.|Se alistó en el ejército.
+earth|n|tierra (planeta)|The Earth is round.|La Tierra es redonda.
+forget|v|olvidar|Don't forget!|¡No te olvides!|forgot,forgotten
+goal|n|objetivo; gol|What's your goal?|¿Cuál es tu objetivo?
+huge|adj|enorme|A huge house.|Una casa enorme.
+internet|n|internet|I read it on the internet.|Lo leí en internet.
+listen|v|escuchar|Listen to me.|Escúchame.
+practice|n|práctica; practicar (v)|Practice makes perfect.|La práctica hace al maestro.|practise
+rule|n|regla, norma|Follow the rules.|Sigue las normas.
+sea|n|mar|I love the sea.|Me encanta el mar.
+sir|n|señor|Yes, sir.|Sí, señor.
+success|n|éxito (¡no «suceso»!)|The party was a success.|La fiesta fue un éxito.
+towards|prep|hacia|Walk towards the river.|Camina hacia el río.|toward
+access|n|acceso|Internet access.|Acceso a internet.
+below|prep|debajo de, por debajo|See the notes below.|Mira las notas de abajo.
+create|v|crear|Create an account.|Crea una cuenta.
+deep|adj|profundo|The water is deep.|El agua es profunda.
+mark|n|marca; nota (examen)|I got good marks.|Saqué buenas notas.
+offer|v|ofrecer; oferta (n)|Can I offer you a drink?|¿Te ofrezco algo de beber?
+pass|v|pasar; aprobar|I passed the exam!|¡Aprobé el examen!
+professional|adj|profesional|A professional photographer.|Un fotógrafo profesional.
+risk|n|riesgo|It's a big risk.|Es un gran riesgo.
+sleep|v|dormir; sueño (n)|I can't sleep.|No puedo dormir.|slept
+table|n|mesa; tabla|A table for two, please.|Una mesa para dos, por favor.
+ten|num|diez|Ten minutes.|Diez minutos.
+truth|n|verdad|Tell me the truth.|Dime la verdad.
+ball|n|pelota, balón|Throw the ball.|Lanza la pelota.
+box|n|caja|A box of chocolates.|Una caja de bombones.
+card|n|tarjeta; carta (naipe)|Can I pay by card?|¿Puedo pagar con tarjeta?
+dark|adj|oscuro|It's dark outside.|Fuera está oscuro.
+district|n|distrito, barrio|A business district.|Un distrito financiero.
+mine|pron|mío|This bag is mine.|Este bolso es mío.
+minister|n|ministro|The prime minister.|El primer ministro.
+note|n|nota, apunte; billete|Take notes.|Toma apuntes.
+percent|n|por ciento|Fifty percent.|El cincuenta por ciento.
+piece|n|trozo, pieza|A piece of cake.|Un trozo de tarta.
+product|n|producto|A new product.|Un producto nuevo.
+recent|adj|reciente|A recent study.|Un estudio reciente.
+straight|adj|recto, liso; directamente (adv)|Go straight on.|Sigue todo recto.
+visit|v|visitar; visita (n)|Visit us soon.|Visítanos pronto.
+wall|n|pared, muro|A picture on the wall.|Un cuadro en la pared.
+allow|v|permitir|Dogs are not allowed.|No se permiten perros.
+culture|n|cultura|Spanish culture.|La cultura española.
+fan|n|aficionado, fan; ventilador|I'm a big fan.|Soy muy fan.
+growth|n|crecimiento|Economic growth.|Crecimiento económico.
+marry|v|casarse con|Will you marry me?|¿Te quieres casar conmigo?|married
+officer|n|agente, oficial|A police officer.|Un agente de policía.
+pain|n|dolor|I have a pain in my back.|Me duele la espalda.
+respect|n|respeto; respetar (v)|Respect your elders.|Respeta a los mayores.
+response|n|respuesta|No response yet.|Todavía no hay respuesta.
+river|n|río|The river is long.|El río es largo.
+rock|n|roca; rock|A big rock.|Una roca grande.
+shall|aux|(ofrecer/sugerir) ¿...?|Shall we go?|¿Nos vamos?
+speak|v|hablar|Do you speak English?|¿Hablas inglés?|spoke,spoken
+specific|adj|específico, concreto|Be more specific.|Sé más concreto.
+standard|n|nivel, estándar|High standards.|Un nivel alto.
+tonight|adv|esta noche|What are you doing tonight?|¿Qué haces esta noche?
+album|n|álbum|Their new album.|Su nuevo álbum.
+century|n|siglo|The 21st century.|El siglo XXI.
+charge|v|cobrar; cargar|They charged me ten euros.|Me cobraron diez euros.

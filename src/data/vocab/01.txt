@@ -1,0 +1,393 @@
+the|det|el, la, los, las|The door is open.|La puerta está abierta.
+to|prep|a, hacia; para (+ verbo)|I want to go to the beach.|Quiero ir a la playa.
+and|conj|y|Tea and coffee, please.|Té y café, por favor.
+of|prep|de|A cup of tea.|Una taza de té.
+a|det|un, una|I have a dog.|Tengo un perro.|an
+in|prep|en, dentro de|She lives in Madrid.|Ella vive en Madrid.
+I|pron|yo|I am tired.|Estoy cansado.
+me|pron|me, mí (objeto de I)|Can you help me?|¿Me puedes ayudar?
+be|v|ser, estar|I want to be a doctor.|Quiero ser médico.|am,is,are,was,were,been,being,'m,'s,'re
+for|prep|para, por, durante|This is for you.|Esto es para ti.
+that|det|ese, eso, aquel; que|That car is mine.|Ese coche es mío.|those
+you|pron|tú, usted, vosotros|Are you ready?|¿Estás listo?
+it|pron|ello, lo, la (cosa)|It is cold today.|Hoy hace frío.
+on|prep|en, sobre, encima de|The book is on the table.|El libro está sobre la mesa.
+with|prep|con|I live with my sister.|Vivo con mi hermana.
+this|det|este, esta, esto|This is my house.|Esta es mi casa.|these
+as|conj|como, mientras|She works as a nurse.|Trabaja como enfermera.
+have|v|tener, haber|I have two brothers.|Tengo dos hermanos.|has,had,having,'ve,'d
+at|prep|en (lugar, hora)|See you at five.|Nos vemos a las cinco.
+he|pron|él|He is my friend.|Él es mi amigo.
+him|pron|le, lo, él (objeto de he)|I called him yesterday.|Lo llamé ayer.
+not|adv|no|I am not hungry.|No tengo hambre.|n't
+by|prep|por, junto a, para (plazo)|Finish it by Friday.|Termínalo para el viernes.
+but|conj|pero|It is small but nice.|Es pequeño pero bonito.
+from|prep|de, desde|I am from Spain.|Soy de España.
+my|det|mi, mis|My name is Ana.|Me llamo Ana.
+or|conj|o|Tea or coffee?|¿Té o café?
+we|pron|nosotros|We are late.|Llegamos tarde.
+us|pron|nos, nosotros (objeto de we)|Come with us.|Ven con nosotros.
+your|det|tu, tus, su (de usted)|Is this your bag?|¿Es esta tu bolsa?
+all|det|todo, todos|All my friends are here.|Todos mis amigos están aquí.
+so|adv|tan, así que, entonces|I was tired, so I went home.|Estaba cansado, así que me fui a casa.
+his|det|su (de él)|His car is red.|Su coche es rojo.
+they|pron|ellos, ellas|They live in London.|Viven en Londres.
+them|pron|los, les, ellos (objeto de they)|I love them.|Los quiero.
+if|conj|si (condicional)|Call me if you need help.|Llámame si necesitas ayuda.
+one|num|uno; uno (pronombre)|I have one question.|Tengo una pregunta.
+can|aux|poder, saber (hacer)|Can you swim?|¿Sabes nadar?|could
+will|aux|(futuro) -ré, -rás|I will call you tomorrow.|Te llamaré mañana.|'ll,won't
+just|adv|solo, justo, acabar de|I just arrived.|Acabo de llegar.
+like|v|gustar; como (prep)|I like chocolate.|Me gusta el chocolate.
+about|prep|sobre, acerca de; aproximadamente|It's a film about love.|Es una película sobre el amor.
+up|adv|arriba, hacia arriba|Stand up, please.|Levántate, por favor.
+out|adv|fuera|Get out of the car.|Sal del coche.
+what|pron|qué, lo que|What is your name?|¿Cómo te llamas?
+when|adv|cuándo, cuando|When does the train leave?|¿Cuándo sale el tren?
+more|det|más|I need more time.|Necesito más tiempo.
+do|v|hacer; (auxiliar)|What do you do?|¿A qué te dedicas?|does,did,done,doing,don't,doesn't,didn't
+no|det|no, ningún|There is no milk.|No hay leche.
+who|pron|quién, que|Who is that man?|¿Quién es ese hombre?
+their|det|su, sus (de ellos)|Their house is big.|Su casa es grande.
+there|adv|allí, ahí; (there is) hay|There is a problem.|Hay un problema.
+her|pron|ella, la, le; su (de ella)|I saw her yesterday.|La vi ayer.
+which|pron|cuál, que|Which one do you want?|¿Cuál quieres?
+time|n|tiempo; vez; hora|What time is it?|¿Qué hora es?
+get|v|conseguir, obtener, llegar, ponerse|I get home at six.|Llego a casa a las seis.|got,gotten,getting
+would|aux|(condicional) -ría|I would like a coffee.|Me gustaría un café.|'d
+she|pron|ella|She is a teacher.|Ella es profesora.
+new|adj|nuevo|I need new shoes.|Necesito zapatos nuevos.
+people|n|gente, personas|Many people live here.|Mucha gente vive aquí.
+how|adv|cómo|How are you?|¿Cómo estás?
+some|det|algo de, algunos|I need some water.|Necesito algo de agua.
+also|adv|también|She also speaks French.|También habla francés.
+now|adv|ahora|I'm busy now.|Ahora estoy ocupado.
+other|adj|otro|The other day I saw him.|El otro día lo vi.
+its|det|su (de una cosa o animal)|The dog wagged its tail.|El perro movió su cola.
+our|det|nuestro|Our flat is small.|Nuestro piso es pequeño.
+than|conj|que (comparación)|She is taller than me.|Ella es más alta que yo.
+good|adj|bueno, bien|This is a good idea.|Es una buena idea.|better,best
+only|adv|solo, único|I only have five euros.|Solo tengo cinco euros.
+after|prep|después de|Let's meet after work.|Quedemos después del trabajo.
+first|adj|primero|This is my first time here.|Es mi primera vez aquí.
+into|prep|en, dentro de (movimiento)|She went into the room.|Entró en la habitación.
+know|v|saber, conocer|I don't know.|No lo sé.|knew,known
+see|v|ver|Can you see the sea?|¿Ves el mar?|saw,seen
+two|num|dos|I have two cats.|Tengo dos gatos.
+make|v|hacer, fabricar|Let's make dinner.|Hagamos la cena.|made
+over|prep|sobre, por encima; más de; terminado|The film is over.|La película ha terminado.
+think|v|pensar, creer|I think you're right.|Creo que tienes razón.|thought
+any|det|algún, ningún (en preguntas y negativas)|Do you have any questions?|¿Tienes alguna pregunta?
+then|adv|entonces, luego|First eat, then go.|Primero come, luego vete.
+could|aux|podría, podía|Could you help me?|¿Podrías ayudarme?
+back|adv|de vuelta, atrás; espalda (n)|I'll be back soon.|Volveré pronto.
+want|v|querer|I want a glass of water.|Quiero un vaso de agua.
+because|conj|porque|I stayed home because it was raining.|Me quedé en casa porque llovía.
+go|v|ir|We go to work by bus.|Vamos al trabajo en autobús.|goes,went,gone
+well|adv|bien|She speaks English well.|Habla bien inglés.
+say|v|decir|What did you say?|¿Qué has dicho?|said
+way|n|camino, manera|This is the way to the station.|Este es el camino a la estación.
+most|det|la mayoría, lo más|Most people agree.|La mayoría de la gente está de acuerdo.
+much|det|mucho (incontable)|Thank you very much.|Muchas gracias.
+very|adv|muy|It's very hot.|Hace mucho calor.
+where|adv|dónde|Where do you live?|¿Dónde vives?
+even|adv|incluso, aún|It's even better than I thought.|Es incluso mejor de lo que pensaba.
+should|aux|debería|You should rest.|Deberías descansar.
+may|aux|puede que, poder (permiso)|It may rain later.|Puede que llueva luego.|might
+here|adv|aquí|Come here.|Ven aquí.
+need|v|necesitar|I need help.|Necesito ayuda.
+really|adv|realmente, de verdad|I really like it.|Me gusta de verdad.
+right|adj|correcto; derecho|You're right.|Tienes razón.
+work|v|trabajar; funcionar; trabajo (n)|I work in an office.|Trabajo en una oficina.
+year|n|año|I'm thirty years old.|Tengo treinta años.
+day|n|día|Have a nice day.|Que tengas un buen día.
+too|adv|también; demasiado|It's too expensive.|Es demasiado caro.
+before|prep|antes de|Wash your hands before eating.|Lávate las manos antes de comer.
+off|adv|apagado; fuera; de descuento|Turn off the light.|Apaga la luz.
+why|adv|por qué|Why are you sad?|¿Por qué estás triste?
+still|adv|todavía|I still live with my parents.|Todavía vivo con mis padres.
+take|v|tomar, coger, llevar|Take an umbrella.|Coge un paraguas.|took,taken
+many|det|muchos|Many people came.|Vino mucha gente.
+never|adv|nunca|I never eat meat.|Nunca como carne.
+life|n|vida|Life is beautiful.|La vida es bella.|lives
+world|n|mundo|She wants to travel the world.|Quiere viajar por el mundo.
+down|adv|abajo, hacia abajo|Sit down, please.|Siéntate, por favor.
+great|adj|genial, gran|That's a great idea!|¡Es una idea genial!
+through|prep|a través de, por|We walked through the park.|Caminamos por el parque.
+last|adj|último; pasado|I saw him last week.|Lo vi la semana pasada.
+while|conj|mientras|I read while I wait.|Leo mientras espero.
+such|det|tal, tan|It was such a good day.|Fue un día tan bueno.
+love|v|amar, encantar; amor (n)|I love this song.|Me encanta esta canción.
+man|n|hombre|That man is my uncle.|Ese hombre es mi tío.|men
+home|n|casa, hogar|I'm going home.|Me voy a casa.
+long|adj|largo|It's a long story.|Es una larga historia.
+look|v|mirar; parecer|Look at this photo.|Mira esta foto.
+something|pron|algo|I want to tell you something.|Quiero decirte algo.
+use|v|usar, utilizar|Can I use your phone?|¿Puedo usar tu teléfono?
+same|adj|mismo|We have the same car.|Tenemos el mismo coche.
+both|det|ambos, los dos|Both answers are correct.|Ambas respuestas son correctas.
+every|det|cada, todos los|I run every morning.|Corro todas las mañanas.
+come|v|venir|Come with me.|Ven conmigo.|came
+part|n|parte|This is the best part.|Esta es la mejor parte.
+state|n|estado|The state of the roads is bad.|El estado de las carreteras es malo.
+three|num|tres|Three coffees, please.|Tres cafés, por favor.
+around|prep|alrededor de, por; aproximadamente|We walked around the city.|Paseamos por la ciudad.
+between|prep|entre (dos)|The bank is between the café and the shop.|El banco está entre la cafetería y la tienda.
+always|adv|siempre|She is always late.|Siempre llega tarde.
+find|v|encontrar|I can't find my keys.|No encuentro mis llaves.|found
+help|v|ayudar; ayuda (n)|Can you help me?|¿Puedes ayudarme?
+high|adj|alto (altura, nivel)|The prices are very high.|Los precios son muy altos.
+little|adj|pequeño; poco|A little milk, please.|Un poco de leche, por favor.
+old|adj|viejo, mayor|How old are you?|¿Cuántos años tienes?
+since|prep|desde|I've lived here since 2010.|Vivo aquí desde 2010.
+another|det|otro (uno más)|Can I have another one?|¿Me das otro?
+own|adj|propio|I have my own room.|Tengo mi propia habitación.
+thing|n|cosa|There's one more thing.|Hay una cosa más.
+under|prep|debajo de|The cat is under the bed.|El gato está debajo de la cama.
+during|prep|durante|I slept during the film.|Dormí durante la película.
+game|n|juego; partido|Do you want to play a game?|¿Quieres jugar a un juego?
+give|v|dar|Give me your hand.|Dame la mano.|gave,given
+house|n|casa|They bought a new house.|Compraron una casa nueva.
+place|n|lugar, sitio|This is a nice place.|Es un sitio agradable.
+school|n|escuela, colegio|My kids go to school by bike.|Mis hijos van al colegio en bici.
+again|adv|otra vez, de nuevo|Say it again, please.|Dilo otra vez, por favor.
+next|adj|siguiente, próximo|See you next week.|Nos vemos la semana que viene.
+each|det|cada|Each room has a bathroom.|Cada habitación tiene baño.
+without|prep|sin|Coffee without sugar.|Café sin azúcar.
+against|prep|contra|I'm against the idea.|Estoy en contra de la idea.
+end|n|final, fin|The end of the story.|El final de la historia.
+must|aux|deber, tener que|You must wear a seatbelt.|Debes llevar cinturón.
+show|v|mostrar, enseñar; espectáculo (n)|Show me your ticket.|Enséñame tu billete.|shown
+big|adj|grande|It's a big city.|Es una ciudad grande.
+feel|v|sentir(se)|I feel happy.|Me siento feliz.|felt
+sure|adj|seguro|Are you sure?|¿Estás seguro?
+team|n|equipo|Our team won.|Nuestro equipo ganó.
+ever|adv|alguna vez|Have you ever been to London?|¿Has estado alguna vez en Londres?
+family|n|familia|I love my family.|Quiero a mi familia.
+keep|v|mantener, guardar, seguir|Keep the change.|Quédese con el cambio.|kept
+might|aux|podría, puede que|I might be late.|Puede que llegue tarde.
+please|adv|por favor|A coffee, please.|Un café, por favor.
+put|v|poner|Put it on the table.|Ponlo en la mesa.|put
+money|n|dinero|I don't have much money.|No tengo mucho dinero.
+free|adj|libre; gratis|The museum is free on Sundays.|El museo es gratis los domingos.
+second|adj|segundo|It's my second visit.|Es mi segunda visita.
+someone|pron|alguien|Someone is at the door.|Hay alguien en la puerta.
+away|adv|lejos, fuera|Go away!|¡Vete!
+left|adj|izquierda|Turn left at the corner.|Gira a la izquierda en la esquina.
+number|n|número|What's your phone number?|¿Cuál es tu número de teléfono?
+city|n|ciudad|Madrid is a big city.|Madrid es una ciudad grande.
+lot|n|(a lot of) mucho, muchos|I have a lot of work.|Tengo mucho trabajo.
+name|n|nombre|What's your name?|¿Cómo te llamas?
+night|n|noche|Good night!|¡Buenas noches!
+play|v|jugar; tocar (música); obra (n)|Do you play the guitar?|¿Tocas la guitarra?
+until|prep|hasta|Wait until tomorrow.|Espera hasta mañana.
+company|n|empresa; compañía|She works for a big company.|Trabaja para una gran empresa.
+few|det|pocos; (a few) unos cuantos|I have a few friends here.|Tengo unos cuantos amigos aquí.|fewer,fewest
+let|v|dejar, permitir|Let me help you.|Déjame ayudarte.|let
+real|adj|real, verdadero|Is that a real diamond?|¿Es un diamante de verdad?
+call|v|llamar; llamada (n)|I'll call you later.|Te llamo luego.
+different|adj|diferente, distinto|We are very different.|Somos muy diferentes.
+set|v|poner, fijar; conjunto (n)|Set the alarm for seven.|Pon la alarma a las siete.|set
+however|adv|sin embargo|It's cheap. However, it's not good.|Es barato. Sin embargo, no es bueno.
+god|n|dios|Oh my God!|¡Dios mío!
+government|n|gobierno|The government announced new taxes.|El gobierno anunció nuevos impuestos.
+group|n|grupo|We travel in a group.|Viajamos en grupo.
+public|adj|público|Public transport is cheap here.|El transporte público es barato aquí.
+top|n|parte de arriba, cima; mejor (adj)|At the top of the page.|En la parte de arriba de la página.
+woman|n|mujer|That woman is my boss.|Esa mujer es mi jefa.|women
+business|n|negocio, empresa|She runs her own business.|Tiene su propio negocio.
+care|v|importar, preocuparse; cuidado (n)|I don't care.|No me importa.
+start|v|empezar|The class starts at nine.|La clase empieza a las nueve.
+system|n|sistema|The system is down.|El sistema no funciona.
+week|n|semana|I work five days a week.|Trabajo cinco días a la semana.
+already|adv|ya|I've already eaten.|Ya he comido.
+anything|pron|algo, nada (en preguntas y negativas)|Do you need anything?|¿Necesitas algo?
+case|n|caso; funda|In that case, let's go.|En ese caso, vámonos.
+nothing|pron|nada|There's nothing in the fridge.|No hay nada en la nevera.
+person|n|persona|She's a nice person.|Es una persona maja.
+today|adv|hoy|Today is Monday.|Hoy es lunes.
+change|v|cambiar; cambio (n)|I want to change my ticket.|Quiero cambiar mi billete.
+enough|det|suficiente, bastante|We have enough food.|Tenemos comida suficiente.
+everything|pron|todo|Everything is fine.|Todo está bien.
+full|adj|lleno|The bus is full.|El autobús está lleno.
+live|v|vivir|Where do you live?|¿Dónde vives?
+point|n|punto; sentido|What's the point?|¿Qué sentido tiene?
+read|v|leer|I read every night.|Leo todas las noches.|read
+tell|v|decir, contar|Tell me the truth.|Dime la verdad.|told
+yet|adv|todavía (negativas), ya (preguntas)|I haven't finished yet.|Todavía no he terminado.
+bad|adj|malo|The weather is bad.|Hace mal tiempo.|worse,worst
+four|num|cuatro|Four people came.|Vinieron cuatro personas.
+hard|adj|duro, difícil; mucho (adv)|This exercise is hard.|Este ejercicio es difícil.
+mean|v|significar, querer decir|What does this word mean?|¿Qué significa esta palabra?|meant
+once|adv|una vez|I go to the gym once a week.|Voy al gimnasio una vez a la semana.
+support|v|apoyar; apoyo (n)|My family supports me.|Mi familia me apoya.
+include|v|incluir|Breakfast is included.|El desayuno está incluido.
+music|n|música|What music do you like?|¿Qué música te gusta?
+power|n|poder; electricidad|There was a power cut.|Hubo un corte de luz.
+stop|v|parar, dejar de|Stop talking, please.|Deja de hablar, por favor.
+water|n|agua|A glass of water, please.|Un vaso de agua, por favor.
+base|n|base|The base of the lamp is heavy.|La base de la lámpara pesa.
+believe|v|creer|I believe you.|Te creo.
+head|n|cabeza|My head hurts.|Me duele la cabeza.
+national|adj|nacional|It's a national holiday.|Es fiesta nacional.
+small|adj|pequeño|A small coffee, please.|Un café pequeño, por favor.
+white|adj|blanco|She wore a white dress.|Llevaba un vestido blanco.
+far|adv|lejos|Is it far from here?|¿Está lejos de aquí?
+job|n|trabajo, empleo|I have a new job.|Tengo un trabajo nuevo.
+side|n|lado|On the other side of the street.|Al otro lado de la calle.
+though|conj|aunque|It was cold, though sunny.|Hacía frío, aunque hacía sol.
+try|v|intentar, probar|Try this cake.|Prueba esta tarta.
+yes|int|sí|Yes, I agree.|Sí, estoy de acuerdo.
+actually|adv|en realidad (¡no «actualmente»!)|Actually, I'm from Seville.|En realidad, soy de Sevilla.
+late|adj|tarde; tardío|Sorry I'm late.|Perdón por llegar tarde.
+less|det|menos; (at least) al menos|I want to spend less money.|Quiero gastar menos dinero.|least
+line|n|línea; cola|Wait in line.|Espera en la cola.
+order|v|pedir (comida), ordenar; orden, pedido (n)|Are you ready to order?|¿Están listos para pedir?
+party|n|fiesta; partido (político)|Are you coming to the party?|¿Vienes a la fiesta?
+run|v|correr; dirigir|I run in the park.|Corro en el parque.|ran,run
+service|n|servicio|The service was excellent.|El servicio fue excelente.
+country|n|país; campo|Spain is a beautiful country.|España es un país precioso.
+open|v|abrir; abierto (adj)|Open the window, please.|Abre la ventana, por favor.
+season|n|estación; temporada|Summer is my favourite season.|El verano es mi estación favorita.
+thank|v|dar las gracias|Thank you for your help.|Gracias por tu ayuda.
+child|n|niño, hijo|They have one child.|Tienen un hijo.|children
+everyone|pron|todos, todo el mundo|Everyone is here.|Están todos aquí.
+general|adj|general|In general, I agree.|En general, estoy de acuerdo.
+area|n|zona, área|I live in a quiet area.|Vivo en una zona tranquila.
+black|adj|negro|A black coffee, please.|Un café solo, por favor.
+following|adj|siguiente|The following day, it rained.|Al día siguiente, llovió.
+law|n|ley; derecho|It's against the law.|Va contra la ley.
+together|adv|juntos|Let's work together.|Trabajemos juntos.
+war|n|guerra|The war lasted four years.|La guerra duró cuatro años.
+whole|adj|entero, todo|I ate the whole pizza.|Me comí la pizza entera.
+car|n|coche|My car is old.|Mi coche es viejo.
+face|n|cara|Wash your face.|Lávate la cara.
+five|num|cinco|Five minutes, please.|Cinco minutos, por favor.
+kind|n|tipo, clase; amable (adj)|What kind of music do you like?|¿Qué tipo de música te gusta?
+maybe|adv|quizás, a lo mejor|Maybe tomorrow.|Quizás mañana.
+per|prep|por (cada)|Ten euros per person.|Diez euros por persona.
+president|n|presidente|The president gave a speech.|El presidente dio un discurso.
+story|n|historia, cuento|Tell me a story.|Cuéntame un cuento.
+course|n|curso; (of course) por supuesto|Of course you can.|Por supuesto que puedes.
+health|n|salud|Health is the most important thing.|La salud es lo más importante.
+hope|v|esperar (desear); esperanza (n)|I hope you feel better.|Espero que te mejores.
+important|adj|importante|This is very important.|Esto es muy importante.
+news|n|noticias|Did you see the news?|¿Has visto las noticias?
+within|prep|dentro de|Within two days.|Dentro de dos días.
+able|adj|capaz; (be able to) poder|I wasn't able to sleep.|No pude dormir.
+book|n|libro; reservar (v)|I'm reading a good book.|Estoy leyendo un buen libro.
+early|adj|temprano|I get up early.|Me levanto temprano.
+friend|n|amigo|She's my best friend.|Es mi mejor amiga.
+information|n|información (incontable)|I need more information.|Necesito más información.
+local|adj|local, del barrio|We eat at a local restaurant.|Comemos en un restaurante del barrio.
+oh|int|oh, ah|Oh, I see.|Ah, ya veo.
+post|n|correo; publicación|I saw your post on Instagram.|Vi tu publicación en Instagram.
+thanks|int|gracias|Thanks a lot!|¡Muchas gracias!
+video|n|vídeo|Watch this video.|Mira este vídeo.
+young|adj|joven|She's very young.|Es muy joven.
+ago|adv|hace (tiempo)|I met him two years ago.|Lo conocí hace dos años.
+social|adj|social|Social media is everywhere.|Las redes sociales están en todas partes.
+talk|v|hablar, charlar|We need to talk.|Tenemos que hablar.
+court|n|tribunal; pista (deporte)|The case went to court.|El caso fue a juicio.
+fact|n|hecho; (in fact) de hecho|In fact, I was right.|De hecho, tenía razón.
+guy|n|tío, chico (coloquial)|He's a nice guy.|Es un buen tío.
+half|n|mitad, medio|Half an hour.|Media hora.
+hand|n|mano|Raise your hand.|Levanta la mano.
+level|n|nivel|What's your level of English?|¿Qué nivel de inglés tienes?
+mind|n|mente; (v) importar|Do you mind if I sit here?|¿Te importa si me siento aquí?
+often|adv|a menudo|I often go to the cinema.|Voy al cine a menudo.
+single|adj|solo, único; soltero|Are you single?|¿Estás soltero?
+become|v|convertirse en, llegar a ser|She became a doctor.|Se hizo médica.|became
+body|n|cuerpo|Exercise is good for your body.|El ejercicio es bueno para el cuerpo.
+control|v|controlar; control (n)|Control your dog, please.|Controle a su perro, por favor.
+death|n|muerte|The death of a friend is hard.|La muerte de un amigo es dura.
+food|n|comida|I love Italian food.|Me encanta la comida italiana.
+hour|n|hora|The trip takes one hour.|El viaje dura una hora.
+office|n|oficina|I work in an office.|Trabajo en una oficina.
+pay|v|pagar|Can I pay by card?|¿Puedo pagar con tarjeta?|paid
+problem|n|problema|No problem!|¡No hay problema!
+south|n|sur|Seville is in the south.|Sevilla está en el sur.
+true|adj|verdad, cierto|Is it true?|¿Es verdad?
+almost|adv|casi|It's almost ready.|Está casi listo.
+history|n|historia (del pasado)|I love history.|Me encanta la historia.
+large|adj|grande (¡no «largo»!)|A large pizza, please.|Una pizza grande, por favor.
+lose|v|perder|Don't lose your keys.|No pierdas las llaves.|lost
+research|n|investigación|She does research on cancer.|Investiga sobre el cáncer.
+room|n|habitación, cuarto; espacio|My room is small.|Mi habitación es pequeña.
+several|det|varios|I've been there several times.|He estado allí varias veces.
+university|n|universidad|She studies at university.|Estudia en la universidad.
+win|v|ganar (competición)|We won the match.|Ganamos el partido.|won
+wrong|adj|equivocado, incorrecto|Sorry, wrong number.|Perdón, me he equivocado de número.
+along|prep|a lo largo de, por|We walked along the beach.|Paseamos por la playa.
+anyone|pron|alguien, nadie (preguntas y negativas)|Is anyone there?|¿Hay alguien?
+else|adv|más, otro|Anything else?|¿Algo más?
+girl|n|chica, niña|The girl is reading.|La niña está leyendo.
+matter|v|importar; asunto (n)|It doesn't matter.|No importa.
+pretty|adv|bastante; bonito (adj)|It's pretty good.|Está bastante bien.
+remember|v|recordar, acordarse|I don't remember his name.|No me acuerdo de su nombre.
+air|n|aire|I need some fresh air.|Necesito aire fresco.
+bit|n|(a bit) un poco|I'm a bit tired.|Estoy un poco cansado.
+hit|v|golpear, pegar|The ball hit the window.|La pelota golpeó la ventana.|hit
+nice|adj|agradable, bonito, majo|Nice to meet you.|Encantado de conocerte.
+probably|adv|probablemente|I'll probably be late.|Probablemente llegue tarde.
+understand|v|entender|I don't understand.|No entiendo.|understood
+yeah|int|sí (coloquial)|Yeah, sure.|Sí, claro.
+class|n|clase|My English class is on Tuesday.|Mi clase de inglés es el martes.
+close|v|cerrar; cerca (adj)|Close the door, please.|Cierra la puerta, por favor.
+idea|n|idea|Good idea!|¡Buena idea!
+international|adj|internacional|It's an international company.|Es una empresa internacional.
+past|n|pasado|Forget the past.|Olvida el pasado.
+possible|adj|posible|Is it possible?|¿Es posible?
+cause|v|causar; causa (n)|The storm caused problems.|La tormenta causó problemas.
+due|adj|(due to) debido a; previsto|The train is due at five.|El tren llega a las cinco.
+happy|adj|feliz, contento|I'm happy to see you.|Me alegro de verte.
+human|adj|humano|It's human nature.|Es la naturaleza humana.
+member|n|miembro, socio|Are you a member?|¿Eres socio?
+month|n|mes|I'll see you next month.|Te veo el mes que viene.
+move|v|mover(se); mudarse|We moved to Valencia.|Nos mudamos a Valencia.
+question|n|pregunta|Can I ask a question?|¿Puedo hacer una pregunta?
+series|n|serie|I'm watching a new series.|Estoy viendo una serie nueva.
+wait|v|esperar (aguardar)|Wait for me!|¡Espérame!
+ask|v|preguntar, pedir|Can I ask you something?|¿Puedo preguntarte algo?
+community|n|comunidad|It's a friendly community.|Es una comunidad amable.
+data|n|datos|We need more data.|Necesitamos más datos.
+leave|v|irse, salir; dejar|The train leaves at ten.|El tren sale a las diez.|left
+north|n|norte|Bilbao is in the north.|Bilbao está en el norte.
+special|adj|especial|Today is a special day.|Hoy es un día especial.
+watch|v|ver (tele), mirar; reloj (n)|We watched a film.|Vimos una película.
+either|det|cualquiera de los dos; tampoco|I don't like it either.|A mí tampoco me gusta.
+future|n|futuro|In the future, I'll live by the sea.|En el futuro viviré junto al mar.
+light|n|luz; ligero (adj)|Turn on the light.|Enciende la luz.
+low|adj|bajo|The prices are low.|Los precios son bajos.
+million|num|millón|A million people live there.|Allí vive un millón de personas.
+morning|n|mañana (parte del día)|Good morning!|¡Buenos días!
+police|n|policía|Call the police!|¡Llama a la policía!
+short|adj|corto, bajo (estatura)|He has short hair.|Tiene el pelo corto.
+stay|v|quedarse, alojarse|We stayed at a hotel.|Nos alojamos en un hotel.
+age|n|edad|At my age, I need to rest.|A mi edad necesito descansar.
+buy|v|comprar|I want to buy a car.|Quiero comprar un coche.|bought
+deal|n|trato, acuerdo; (a great deal) mucho|It's a deal!|¡Trato hecho!
+rather|adv|bastante; (would rather) preferir|I'd rather stay home.|Prefiero quedarme en casa.
+reason|n|razón, motivo|There's no reason to worry.|No hay motivo para preocuparse.
+red|adj|rojo|A red car.|Un coche rojo.
+report|n|informe; informar (v)|I need to write a report.|Tengo que escribir un informe.
+soon|adv|pronto|See you soon!|¡Hasta pronto!
+third|adj|tercero|It's on the third floor.|Está en el tercer piso.
+turn|v|girar; (n) turno|Turn right.|Gira a la derecha.
+whether|conj|si (entre opciones)|I don't know whether to go.|No sé si ir.
+among|prep|entre (varios)|She's popular among students.|Es popular entre los estudiantes.
+check|v|comprobar, revisar|Check your email.|Revisa tu correo.
+development|n|desarrollo|The development of the city.|El desarrollo de la ciudad.
+form|n|formulario; forma|Fill in this form.|Rellena este formulario.
+further|adv|más lejos; más (información)|For further information, call us.|Para más información, llámenos.
+heart|n|corazón|My heart is beating fast.|Mi corazón late rápido.
+minute|n|minuto|Wait a minute.|Espera un minuto.
+myself|pron|yo mismo, me|I made it myself.|Lo hice yo mismo.
+yourself|pron|tú mismo, te|Help yourself.|Sírvete.
+act|v|actuar|Act normally.|Actúa con normalidad.
+although|conj|aunque|Although it was late, we went out.|Aunque era tarde, salimos.
+fire|n|fuego, incendio|There's a fire!|¡Hay un incendio!
+fun|n|diversión; divertido (adj)|Have fun!|¡Pásalo bien!
+living|n|vida, sustento|What do you do for a living?|¿A qué te dedicas?
+major|adj|importante, principal|It's a major problem.|Es un problema importante.
+phone|n|teléfono|My phone is dead.|Mi móvil no tiene batería.

@@ -1,0 +1,416 @@
+apply|v|solicitar; aplicar|Apply for the job.|Solicita el puesto.
+authority|n|autoridad|The local authorities.|Las autoridades locales.
+basis|n|base; (on a daily basis) a diario|On a regular basis.|De forma regular.
+draw|v|dibujar|Can you draw a cat?|¿Sabes dibujar un gato?|drew,drawn
+employee|n|empleado|The company has 50 employees.|La empresa tiene 50 empleados.
+enter|v|entrar; introducir|Enter your password.|Introduce tu contraseña.
+foundation|n|fundación; base|A charity foundation.|Una fundación benéfica.
+gain|v|ganar, obtener|Gain experience.|Ganar experiencia.
+memory|n|memoria; recuerdo|Good memories.|Buenos recuerdos.
+ring|n|anillo; sonar (v)|The phone is ringing.|Está sonando el teléfono.|rang,rung
+rise|v|subir, aumentar|Prices are rising.|Los precios están subiendo.|rose,risen
+silver|n|plata|A silver ring.|Un anillo de plata.
+soul|n|alma|Body and soul.|Cuerpo y alma.
+spread|v|extender, untar, propagar|Spread the butter.|Unta la mantequilla.|spread
+supply|n|suministro|Water supply.|Suministro de agua.
+waste|v|malgastar; residuos (n)|Don't waste time.|No pierdas el tiempo.
+weird|adj|raro|That's weird.|Qué raro.
+adult|n|adulto|Two adults and one child.|Dos adultos y un niño.
+apparently|adv|al parecer|Apparently, he's moving.|Al parecer, se muda.
+artist|n|artista|A famous artist.|Un artista famoso.
+edition|n|edición|The new edition.|La nueva edición.
+engineering|n|ingeniería|She studies engineering.|Estudia ingeniería.
+grade|n|nota; curso|Good grades.|Buenas notas.
+healthy|adj|sano|Healthy food.|Comida sana.
+institute|n|instituto|A research institute.|Un instituto de investigación.
+method|n|método|A new method.|Un método nuevo.
+Monday|n|lunes|I hate Mondays.|Odio los lunes.
+obviously|adv|obviamente|Obviously, I said yes.|Obviamente, dije que sí.
+option|n|opción|We have two options.|Tenemos dos opciones.
+prison|n|cárcel|He went to prison.|Fue a la cárcel.
+somebody|pron|alguien|Somebody called you.|Te llamó alguien.
+stone|n|piedra|A stone wall.|Un muro de piedra.
+strength|n|fuerza; punto fuerte|My strengths.|Mis puntos fuertes.
+user|n|usuario|New users.|Usuarios nuevos.
+wild|adj|salvaje|Wild animals.|Animales salvajes.
+window|n|ventana|Open the window.|Abre la ventana.
+winner|n|ganador|And the winner is...|Y el ganador es...
+arrive|v|llegar|When did you arrive?|¿Cuándo llegaste?
+bag|n|bolsa, bolso|A plastic bag.|Una bolsa de plástico.
+bet|v|apostar|I bet you're tired.|Seguro que estás cansado.|bet
+camp|n|campamento; acampar (v)|Summer camp.|Campamento de verano.
+correct|adj|correcto|That's correct.|Correcto.
+dangerous|adj|peligroso|It's dangerous.|Es peligroso.
+extremely|adv|extremadamente|Extremely hot.|Muchísimo calor.
+firm|n|empresa; firme (adj)|A law firm.|Un bufete de abogados.
+handle|v|manejar, gestionar|I can handle it.|Puedo con ello.
+improve|v|mejorar|I want to improve my English.|Quiero mejorar mi inglés.
+indeed|adv|de hecho, efectivamente|Yes, indeed.|Sí, efectivamente.
+negative|adj|negativo|A negative answer.|Una respuesta negativa.
+prevent|v|prevenir, evitar|Prevent accidents.|Evitar accidentes.
+remove|v|quitar|Remove your shoes.|Quítate los zapatos.
+spirit|n|espíritu|Team spirit.|Espíritu de equipo.
+television|n|televisión|Watch television.|Ver la televisión.
+trouble|n|problema, lío|I'm in trouble.|Estoy en un lío.
+advantage|n|ventaja|An advantage over others.|Una ventaja sobre los demás.
+apart|adv|separados; (apart from) aparte de|We live apart.|Vivimos separados.
+aware|adj|consciente|Are you aware of the risk?|¿Eres consciente del riesgo?
+cat|n|gato|I have two cats.|Tengo dos gatos.
+customer|n|cliente|The customer is always right.|El cliente siempre tiene razón.
+dinner|n|cena|What's for dinner?|¿Qué hay de cena?
+dollar|n|dólar|Ten dollars.|Diez dólares.
+eastern|adj|oriental, del este|Eastern Europe.|Europa del Este.
+fifth|adj|quinto|The fifth day.|El quinto día.
+function|n|función|The main function.|La función principal.
+gift|n|regalo|A birthday gift.|Un regalo de cumpleaños.
+herself|pron|ella misma, se|She hurt herself.|Se hizo daño.
+impossible|adj|imposible|Nothing is impossible.|Nada es imposible.
+influence|n|influencia|A bad influence.|Una mala influencia.
+item|n|artículo, elemento|Ten items or less.|Diez artículos o menos.
+marketing|n|marketing|Marketing department.|Departamento de marketing.
+nor|conj|ni|Neither he nor I.|Ni él ni yo.
+progress|n|progreso (incontable)|You're making progress.|Estás progresando.
+proud|adj|orgulloso|I'm proud of you.|Estoy orgulloso de ti.
+shoot|v|disparar; rodar (película)|Don't shoot!|¡No disparen!|shot
+shut|v|cerrar|Shut the door.|Cierra la puerta.|shut
+wood|n|madera; bosque|The table is made of wood.|La mesa es de madera.
+background|n|fondo; formación|Her background is in law.|Viene del mundo del derecho.
+birth|n|nacimiento|Date of birth.|Fecha de nacimiento.
+bridge|n|puente|Cross the bridge.|Cruza el puente.
+concept|n|concepto|A new concept.|Un concepto nuevo.
+copy|n|copia; copiar (v)|Make a copy.|Haz una copia.
+dear|adj|querido|Dear Sir or Madam.|Estimado señor o señora.
+garden|n|jardín|A small garden.|Un jardín pequeño.
+host|n|anfitrión; presentador|The host of the show.|El presentador del programa.
+housing|n|vivienda|Housing prices.|Precios de la vivienda.
+journal|n|revista, diario|A scientific journal.|Una revista científica.
+leadership|n|liderazgo|Strong leadership.|Un liderazgo fuerte.
+length|n|longitud, duración|The length of the film.|La duración de la película.
+lucky|adj|afortunado, con suerte|You're lucky!|¡Qué suerte tienes!
+neither|det|ninguno de los dos; (me neither) yo tampoco|Me neither.|Yo tampoco.
+onto|prep|sobre, a (movimiento)|Get onto the bus.|Sube al autobús.
+possibly|adv|posiblemente|Possibly tomorrow.|Posiblemente mañana.
+prove|v|demostrar|Prove it!|¡Demuéstralo!
+rare|adj|raro, poco común; poco hecho (carne)|A rare steak.|Un filete poco hecho.
+setting|n|ajuste; escenario|Change the settings.|Cambia los ajustes.
+skill|n|habilidad, destreza|Language skills.|Habilidades lingüísticas.
+software|n|software|New software.|Software nuevo.
+thousand|num|mil|A thousand people.|Mil personas.
+tough|adj|duro, difícil|A tough day.|Un día duro.
+alive|adj|vivo|Is it still alive?|¿Sigue vivo?
+apple|n|manzana|An apple a day.|Una manzana al día.
+balance|n|equilibrio; saldo|Work-life balance.|Conciliación laboral.
+birthday|n|cumpleaños|Happy birthday!|¡Feliz cumpleaños!
+boss|n|jefe|My boss is nice.|Mi jefe es majo.
+connection|n|conexión|A slow connection.|Una conexión lenta.
+dress|n|vestido; vestirse (v)|A red dress.|Un vestido rojo.
+fellow|adj|compañero|My fellow students.|Mis compañeros de clase.
+horse|n|caballo|Ride a horse.|Montar a caballo.
+magic|n|magia|Like magic.|Como por arte de magia.
+manage|v|lograr; gestionar|I managed to finish.|Conseguí terminar.
+map|n|mapa|Look at the map.|Mira el mapa.
+request|n|petición, solicitud|A special request.|Una petición especial.
+stick|v|pegar; (stick to) ceñirse a|Stick to the plan.|Cíñete al plan.|stuck
+vehicle|n|vehículo|A rental vehicle.|Un vehículo de alquiler.
+volume|n|volumen|Turn down the volume.|Baja el volumen.
+wake|v|despertar(se)|Wake up!|¡Despierta!|woke,woken
+aid|n|ayuda|First aid.|Primeros auxilios.
+beauty|n|belleza|Natural beauty.|Belleza natural.
+billion|num|mil millones|A billion dollars.|Mil millones de dólares.
+busy|adj|ocupado; concurrido|I'm busy right now.|Ahora estoy ocupado.
+concern|n|preocupación|My main concern.|Mi principal preocupación.
+conversation|n|conversación|A long conversation.|Una larga conversación.
+corner|n|esquina, rincón|On the corner.|En la esquina.
+criminal|n|delincuente|A dangerous criminal.|Un delincuente peligroso.
+cultural|adj|cultural|Cultural differences.|Diferencias culturales.
+develop|v|desarrollar|Develop new skills.|Desarrollar nuevas habilidades.
+driver|n|conductor|A taxi driver.|Un taxista.
+exist|v|existir|Does it exist?|¿Existe?
+farm|n|granja|We live on a farm.|Vivimos en una granja.
+file|n|archivo|Save the file.|Guarda el archivo.
+fix|v|arreglar|Can you fix it?|¿Puedes arreglarlo?
+fly|v|volar|We fly to London tomorrow.|Mañana volamos a Londres.|flew,flown,flies
+guide|n|guía|A tour guide.|Un guía turístico.
+investigation|n|investigación (policial)|A police investigation.|Una investigación policial.
+operate|v|operar, funcionar|How does it operate?|¿Cómo funciona?
+responsibility|n|responsabilidad|It's your responsibility.|Es tu responsabilidad.
+roll|n|rollo; panecillo|A bread roll.|Un panecillo.
+slightly|adv|ligeramente|Slightly better.|Un poco mejor.
+suggest|v|sugerir|I suggest we leave.|Sugiero que nos vayamos.
+surprise|n|sorpresa|What a surprise!|¡Qué sorpresa!
+technical|adj|técnico|A technical problem.|Un problema técnico.
+treat|v|tratar; invitar|I'll treat you to dinner.|Te invito a cenar.
+unique|adj|único|A unique experience.|Una experiencia única.
+variety|n|variedad|A wide variety.|Una gran variedad.
+violence|n|violencia|Stop the violence.|Basta de violencia.
+weapon|n|arma|Nuclear weapons.|Armas nucleares.
+yours|pron|tuyo|Is this yours?|¿Es tuyo?
+youth|n|juventud|Youth hostel.|Albergue juvenil.
+appreciate|v|agradecer, valorar|I appreciate your help.|Agradezco tu ayuda.
+discover|v|descubrir|Discover the city.|Descubre la ciudad.
+dry|adj|seco|Dry clothes.|Ropa seca.
+edge|n|borde|The edge of the table.|El borde de la mesa.
+evil|adj|malvado|An evil man.|Un hombre malvado.
+excited|adj|emocionado, ilusionado|I'm so excited!|¡Qué ilusión!|excite,exciting
+forever|adv|para siempre|I'll love you forever.|Te querré para siempre.
+injury|n|lesión|A knee injury.|Una lesión de rodilla.
+iron|n|hierro; plancha|Iron your shirt.|Plancha la camisa.
+lovely|adj|precioso, encantador|What a lovely day!|¡Qué día tan bonito!
+mad|adj|loco; enfadado|Are you mad at me?|¿Estás enfadado conmigo?
+magazine|n|revista|A fashion magazine.|Una revista de moda.
+parliament|n|parlamento|The British Parliament.|El Parlamento británico.
+prepare|v|preparar|Prepare dinner.|Preparar la cena.
+reference|n|referencia|For future reference.|Para futuras consultas.
+religion|n|religión|Religion and politics.|Religión y política.
+somewhere|adv|en algún sitio|It's somewhere here.|Está por aquí.
+strategy|n|estrategia|A good strategy.|Una buena estrategia.
+web|n|web, red|Search the web.|Busca en la web.
+wine|n|vino|Red wine.|Vino tinto.
+audience|n|público|The audience loved it.|Al público le encantó.
+bay|n|bahía|A beautiful bay.|Una bahía preciosa.
+blog|n|blog|I write a blog.|Escribo un blog.
+core|n|núcleo; principal (adj)|Core values.|Valores fundamentales.
+description|n|descripción|A job description.|Una descripción del puesto.
+excellent|adj|excelente|Excellent work!|¡Excelente trabajo!
+guard|n|guardia, vigilante|A security guard.|Un vigilante de seguridad.
+honest|adj|sincero, honrado|To be honest...|Para ser sincero...
+medicine|n|medicina, medicamento|Take your medicine.|Tómate la medicina.
+mountain|n|montaña|We climbed a mountain.|Subimos una montaña.
+nuclear|adj|nuclear|Nuclear energy.|Energía nuclear.
+port|n|puerto|The port of Barcelona.|El puerto de Barcelona.
+presence|n|presencia|Your presence is required.|Se requiere su presencia.
+reaction|n|reacción|An allergic reaction.|Una reacción alérgica.
+reduce|v|reducir|Reduce costs.|Reducir costes.
+solid|adj|sólido|Solid food.|Comida sólida.
+Spanish|adj|español|I'm Spanish.|Soy español.
+stress|n|estrés|Too much stress.|Demasiado estrés.
+taste|n|sabor, gusto; saber a (v)|It tastes good.|Sabe bien.
+tea|n|té|A cup of tea.|Una taza de té.
+victory|n|victoria|A great victory.|Una gran victoria.
+afternoon|n|tarde|Good afternoon.|Buenas tardes.
+assistant|n|ayudante, asistente|A shop assistant.|Un dependiente.
+citizen|n|ciudadano|A Spanish citizen.|Un ciudadano español.
+classic|adj|clásico|A classic film.|Una película clásica.
+clothes|n|ropa|New clothes.|Ropa nueva.
+electric|adj|eléctrico|An electric car.|Un coche eléctrico.
+emergency|n|emergencia|In case of emergency.|En caso de emergencia.
+entirely|adv|completamente|Entirely different.|Completamente diferente.
+failure|n|fracaso, fallo|A total failure.|Un fracaso total.
+festival|n|festival|A music festival.|Un festival de música.
+flat|n|piso; plano (adj)|I rent a flat.|Alquilo un piso.
+fuel|n|combustible|Fuel prices.|Precios del combustible.
+hello|int|hola|Hello, how are you?|Hola, ¿qué tal?
+ill|adj|enfermo|She's ill.|Está enferma.
+initial|adj|inicial|The initial idea.|La idea inicial.
+introduce|v|presentar; introducir|Let me introduce my wife.|Te presento a mi mujer.
+kick|v|dar una patada|Kick the ball.|Chuta el balón.
+mail|n|correo|Check your mail.|Mira el correo.
+massive|adj|enorme|A massive house.|Una casa enorme.
+pair|n|par|A pair of shoes.|Un par de zapatos.
+plane|n|avión|The plane is late.|El avión va con retraso.
+plenty|pron|de sobra, mucho|We have plenty of time.|Tenemos tiempo de sobra.
+prince|n|príncipe|The prince and the princess.|El príncipe y la princesa.
+proper|adj|apropiado, de verdad|A proper meal.|Una comida como Dios manda.
+quarter|n|cuarto|A quarter past two.|Las dos y cuarto.
+session|n|sesión|A training session.|Una sesión de entrenamiento.
+shape|n|forma; (in shape) en forma|Stay in shape.|Mantente en forma.
+sky|n|cielo|A blue sky.|Un cielo azul.
+teach|v|enseñar|I teach English.|Enseño inglés.|taught
+transfer|n|transferencia; traslado|A bank transfer.|Una transferencia bancaria.
+upper|adj|superior|The upper floor.|La planta de arriba.
+useful|adj|útil|A useful tool.|Una herramienta útil.
+valley|n|valle|A green valley.|Un valle verde.
+willing|adj|dispuesto|I'm willing to help.|Estoy dispuesto a ayudar.
+zone|n|zona|Time zone.|Zona horaria.
+accident|n|accidente|A car accident.|Un accidente de coche.
+advance|n|avance; (in advance) por adelantado|Pay in advance.|Paga por adelantado.
+alternative|n|alternativa|There's no alternative.|No hay alternativa.
+anywhere|adv|en cualquier sitio; en ningún sitio|I can't find it anywhere.|No lo encuentro por ningún sitio.
+bear|n|oso; soportar (v)|A brown bear.|Un oso pardo.|bore,borne
+boat|n|barco, barca|A fishing boat.|Un barco de pesca.
+capacity|n|capacidad|Full capacity.|Aforo completo.
+cheap|adj|barato|It's very cheap.|Es muy barato.
+climate|n|clima|Climate change.|Cambio climático.
+discussion|n|debate, discusión|An interesting discussion.|Un debate interesante.
+duty|n|deber; servicio|On duty.|De servicio.
+fantastic|adj|fantástico|That's fantastic!|¡Fantástico!
+governor|n|gobernador|The governor of California.|El gobernador de California.
+hundred|num|cien|A hundred euros.|Cien euros.
+industrial|adj|industrial|An industrial area.|Un polígono industrial.
+joint|adj|conjunto; articulación (n)|A joint account.|Una cuenta conjunta.
+mix|v|mezclar|Mix the ingredients.|Mezcla los ingredientes.
+museum|n|museo|The Prado Museum.|El Museo del Prado.
+path|n|camino, sendero|A mountain path.|Un sendero de montaña.
+promise|v|prometer; promesa (n)|I promise.|Te lo prometo.
+propose|v|proponer|I propose a toast.|Propongo un brindis.
+purchase|n|compra|Your purchase.|Su compra.
+rain|n|lluvia; llover (v)|It's raining.|Está lloviendo.
+steel|n|acero|Stainless steel.|Acero inoxidable.
+terrible|adj|terrible, fatal|I feel terrible.|Me encuentro fatal.
+tire|n|neumático; cansar (v)|A flat tire.|Una rueda pinchada.|tyre
+vice|adj|vice-|Vice president.|Vicepresidente.
+warm|adj|cálido, templado|Warm water.|Agua templada.
+afraid|adj|asustado; (I'm afraid) me temo que|I'm afraid of dogs.|Me dan miedo los perros.
+beer|n|cerveza|A cold beer.|Una cerveza fría.
+border|n|frontera|The French border.|La frontera francesa.
+command|n|orden, mando|Give a command.|Dar una orden.
+crew|n|tripulación, equipo|The crew of the plane.|La tripulación del avión.
+crowd|n|multitud|A big crowd.|Una gran multitud.
+element|n|elemento|A key element.|Un elemento clave.
+enemy|n|enemigo|My worst enemy.|Mi peor enemigo.
+ensure|v|asegurar(se)|Ensure the door is locked.|Asegúrate de que la puerta esté cerrada.
+environmental|adj|medioambiental|Environmental problems.|Problemas medioambientales.
+fill|v|llenar; (fill in) rellenar|Fill in the form.|Rellena el formulario.
+forest|n|bosque|A dark forest.|Un bosque oscuro.
+intelligence|n|inteligencia|Artificial intelligence.|Inteligencia artificial.
+intend|v|tener la intención|I intend to stay.|Tengo intención de quedarme.
+labor|n|trabajo, mano de obra|Cheap labor.|Mano de obra barata.|labour
+moon|n|luna|A full moon.|Luna llena.
+ocean|n|océano|The Atlantic Ocean.|El océano Atlántico.
+profit|n|beneficio, ganancia|A big profit.|Un gran beneficio.
+proof|n|prueba|Proof of identity.|Prueba de identidad.
+soldier|n|soldado|A young soldier.|Un soldado joven.
+suit|n|traje; quedar bien (v)|A black suit.|Un traje negro.
+appearance|n|aspecto, apariencia|Physical appearance.|Aspecto físico.
+attorney|n|abogado (EE. UU.)|My attorney.|Mi abogado.
+behavior|n|comportamiento|Good behavior.|Buen comportamiento.|behaviour
+chair|n|silla|Sit on the chair.|Siéntate en la silla.
+debt|n|deuda|I'm in debt.|Tengo deudas.
+domestic|adj|doméstico, nacional|Domestic flights.|Vuelos nacionales.
+expensive|adj|caro|It's too expensive.|Es demasiado caro.
+historical|adj|histórico|A historical building.|Un edificio histórico.
+honestly|adv|sinceramente|Honestly, I don't know.|Sinceramente, no lo sé.
+honor|n|honor|It's an honor.|Es un honor.|honour
+jump|v|saltar|Jump!|¡Salta!
+launch|v|lanzar|They launched a new phone.|Lanzaron un nuevo móvil.
+minimum|n|mínimo|Minimum age.|Edad mínima.
+native|adj|nativo|A native speaker.|Un hablante nativo.
+originally|adv|originalmente|Originally from Spain.|Originario de España.
+suddenly|adv|de repente|Suddenly, it started raining.|De repente, empezó a llover.
+supreme|adj|supremo|The Supreme Court.|El Tribunal Supremo.
+survey|n|encuesta|Fill in the survey.|Rellena la encuesta.
+update|n|actualización; actualizar (v)|Software update.|Actualización de software.
+writer|n|escritor|A famous writer.|Un escritor famoso.
+yellow|adj|amarillo|A yellow taxi.|Un taxi amarillo.
+ancient|adj|antiguo|Ancient Rome.|La antigua Roma.
+combine|v|combinar|Combine work and study.|Combinar trabajo y estudios.
+communication|n|comunicación|Good communication.|Buena comunicación.
+connect|v|conectar|Connect to the wifi.|Conéctate al wifi.
+contain|v|contener|It contains nuts.|Contiene frutos secos.
+download|v|descargar|Download the app.|Descarga la aplicación.
+email|n|correo electrónico|Send me an email.|Mándame un correo.
+ending|n|final|A happy ending.|Un final feliz.
+exercise|n|ejercicio|Do some exercise.|Haz ejercicio.
+express|v|expresar|Express your feelings.|Expresa tus sentimientos.
+flow|n|flujo|Cash flow.|Flujo de caja.
+girlfriend|n|novia|His girlfriend is Italian.|Su novia es italiana.
+hero|n|héroe|My hero!|¡Mi héroe!
+illegal|adj|ilegal|It's illegal.|Es ilegal.
+joke|n|chiste, broma|Tell me a joke.|Cuéntame un chiste.
+loan|n|préstamo|A bank loan.|Un préstamo bancario.
+perform|v|actuar, realizar|Perform on stage.|Actuar en el escenario.
+planet|n|planeta|Save the planet.|Salva el planeta.
+restaurant|n|restaurante|A good restaurant.|Un buen restaurante.
+select|v|seleccionar|Select an option.|Selecciona una opción.
+soft|adj|blando, suave|A soft bed.|Una cama blanda.
+sugar|n|azúcar|No sugar, please.|Sin azúcar, por favor.
+transport|n|transporte|Public transport.|Transporte público.
+affair|n|asunto; aventura|Foreign affairs.|Asuntos exteriores.
+appeal|n|atractivo; recurso|The appeal of the city.|El atractivo de la ciudad.
+appropriate|adj|apropiado|Appropriate clothes.|Ropa apropiada.
+confirm|v|confirmar|Confirm your booking.|Confirma tu reserva.
+device|n|dispositivo|A mobile device.|Un dispositivo móvil.
+drama|n|drama|A TV drama.|Una serie dramática.
+entry|n|entrada|Free entry.|Entrada gratuita.
+era|n|era, época|A new era.|Una nueva era.
+factor|n|factor|A key factor.|Un factor clave.
+feed|v|alimentar, dar de comer|Feed the cat.|Dale de comer al gato.|fed
+golden|adj|dorado|Golden hair.|Pelo dorado.
+grant|n|beca, subvención|A research grant.|Una beca de investigación.
+lawyer|n|abogado|I need a lawyer.|Necesito un abogado.
+leg|n|pierna; pata|I broke my leg.|Me rompí la pierna.
+measure|v|medir; medida (n)|Measure the room.|Mide la habitación.
+mistake|n|error|I made a mistake.|Cometí un error.
+platform|n|andén; plataforma|Platform two.|Andén dos.
+pool|n|piscina|Swimming pool.|Piscina.
+regard|n|consideración; (regards) saludos|Best regards.|Saludos cordiales.
+relation|n|relación|International relations.|Relaciones internacionales.
+route|n|ruta|The fastest route.|La ruta más rápida.
+schedule|n|horario, agenda|A busy schedule.|Una agenda apretada.
+scientific|adj|científico|Scientific research.|Investigación científica.
+shoe|n|zapato|New shoes.|Zapatos nuevos.
+smoke|v|fumar; humo (n)|Do you smoke?|¿Fumas?
+squad|n|equipo, plantilla|The national squad.|La selección nacional.
+abuse|n|abuso, maltrato|Drug abuse.|Consumo de drogas.
+angry|adj|enfadado|Don't be angry.|No te enfades.
+candidate|n|candidato|The best candidate.|El mejor candidato.
+comfortable|adj|cómodo|A comfortable sofa.|Un sofá cómodo.
+discuss|v|hablar de, debatir|Let's discuss it.|Hablémoslo.
+emotional|adj|emocional, emotivo|An emotional moment.|Un momento emotivo.
+everywhere|adv|en todas partes|I looked everywhere.|Busqué por todas partes.
+facility|n|instalación|Sports facilities.|Instalaciones deportivas.
+hole|n|agujero|A hole in my sock.|Un agujero en el calcetín.
+holiday|n|vacaciones; festivo|Summer holidays.|Vacaciones de verano.
+internal|adj|interno|Internal affairs.|Asuntos internos.
+Italian|adj|italiano|Italian food.|Comida italiana.
+laugh|v|reír|Don't laugh!|¡No te rías!
+liberal|adj|liberal|A liberal party.|Un partido liberal.
+lunch|n|comida, almuerzo|What's for lunch?|¿Qué hay de comer?
+milk|n|leche|Coffee with milk.|Café con leche.
+pack|v|hacer la maleta; paquete (n)|Pack your bags.|Haz las maletas.
+payment|n|pago|Monthly payment.|Pago mensual.
+relatively|adv|relativamente|Relatively cheap.|Relativamente barato.
+sector|n|sector|The public sector.|El sector público.
+snow|n|nieve; nevar (v)|It's snowing.|Está nevando.
+storm|n|tormenta|A big storm.|Una gran tormenta.
+strike|n|huelga; golpear (v)|A general strike.|Una huelga general.|struck
+studio|n|estudio|A recording studio.|Un estudio de grabación.
+weak|adj|débil|I feel weak.|Me siento débil.
+actor|n|actor|A famous actor.|Un actor famoso.
+apartment|n|piso, apartamento|A two-bedroom apartment.|Un piso de dos habitaciones.
+chain|n|cadena|A hotel chain.|Una cadena hotelera.
+chapter|n|capítulo|Chapter one.|Capítulo uno.
+commit|v|cometer; comprometerse|Commit a crime.|Cometer un delito.
+confidence|n|confianza|Self-confidence.|Confianza en uno mismo.
+cook|v|cocinar; cocinero (n)|I love to cook.|Me encanta cocinar.
+cute|adj|mono, adorable|What a cute dog!|¡Qué perro tan mono!
+equal|adj|igual|Equal rights.|Igualdad de derechos.
+fake|adj|falso|Fake news.|Noticias falsas.
+finance|n|finanzas|Personal finance.|Finanzas personales.
+identity|n|identidad|Identity card.|Documento de identidad.
+journey|n|viaje, trayecto|A long journey.|Un viaje largo.
+kitchen|n|cocina (lugar)|In the kitchen.|En la cocina.
+maintain|v|mantener|Maintain a healthy diet.|Mantener una dieta sana.
+numerous|adj|numerosos|Numerous times.|Numerosas veces.
+quiet|adj|tranquilo, silencioso|A quiet street.|Una calle tranquila.
+reveal|v|revelar|Reveal the secret.|Revelar el secreto.
+specifically|adv|específicamente|Specifically for you.|Específicamente para ti.
+split|v|dividir, partir|Split the bill.|Pagar a medias.|split
+task|n|tarea|A difficult task.|Una tarea difícil.
+twenty|num|veinte|Twenty euros.|Veinte euros.
+urban|adj|urbano|Urban areas.|Zonas urbanas.
+affect|v|afectar|It affects everyone.|Afecta a todos.
+approve|v|aprobar|The plan was approved.|El plan fue aprobado.
+approximately|adv|aproximadamente|Approximately two hours.|Aproximadamente dos horas.
+argument|n|discusión, pelea; argumento|We had an argument.|Tuvimos una discusión.
+arrest|v|detener, arrestar|He was arrested.|Lo detuvieron.
+conflict|n|conflicto|An armed conflict.|Un conflicto armado.
+debate|n|debate|A TV debate.|Un debate televisado.
+determine|v|determinar|Determine the cause.|Determinar la causa.
+document|n|documento|Sign the document.|Firma el documento.
+escape|v|escapar|They escaped from prison.|Escaparon de la cárcel.
+extend|v|ampliar, prolongar|Extend your stay.|Prolonga tu estancia.
+fault|n|culpa; fallo|It's not my fault.|No es culpa mía.
+flower|n|flor|Beautiful flowers.|Flores preciosas.
+friendly|adj|simpático, amable|Friendly people.|Gente simpática.
+properly|adv|correctamente, bien|Do it properly.|Hazlo bien.
+pure|adj|puro|Pure water.|Agua pura.
+resident|n|residente, vecino|Local residents.|Vecinos de la zona.
+secure|adj|seguro, protegido|A secure password.|Una contraseña segura.
+smile|v|sonreír; sonrisa (n)|Smile!|¡Sonríe!
+strange|adj|extraño|A strange noise.|Un ruido extraño.
+talent|n|talento|She has talent.|Tiene talento.
+temperature|n|temperatura|High temperature.|Temperatura alta.
+truck|n|camión|A big truck.|Un camión grande.
+basically|adv|básicamente|Basically, yes.|Básicamente, sí.
+besides|adv|además|Besides, it's late.|Además, es tarde.
