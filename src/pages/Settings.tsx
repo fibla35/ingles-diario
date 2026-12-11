@@ -1,15 +1,17 @@
 import { useEffect, useState } from 'react';
 import { db, exportAll, importAll, setSetting } from '../lib/db';
-import { loadVoices, speak } from '../lib/speech';
+import { loadVoices, speak, ttsEngine } from '../lib/speech';
 import { useSettings } from '../lib/util';
 import { useNavigate } from 'react-router-dom';
-import { IS_ARTIFACT, claudeUse, storage, type Downloads } from '../lib/platform';
+import { IS_ARTIFACT, IS_NATIVE, claudeUse, storage, type Downloads } from '../lib/platform';
 
 export default function SettingsPage() {
   const s = useSettings();
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [msg, setMsg] = useState<string | null>(null);
   const [code, setCode] = useState('');
+  const [apiBase, setApiBase] = useState('');
+  const [voiceMsg, setVoiceMsg] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const navigate = useNavigate();
 
@@ -17,6 +19,22 @@ export default function SettingsPage() {
     void loadVoices().then(setVoices);
   }, []);
   useEffect(() => setCode(s.accessCode), [s.accessCode]);
+  useEffect(() => setApiBase(s.apiBase), [s.apiBase]);
+
+  const testVoice = () => {
+    setVoiceMsg(null);
+    void speak('Hello! This is how I sound. Practice a little every day.').then((r) => {
+      if (!r.ok) {
+        setVoiceMsg(
+          r.error === 'unsupported'
+            ? 'Este navegador no puede leer en voz alta. Prueba con Chrome o con la app de Android.'
+            : r.error === 'not-allowed'
+              ? 'El navegador ha bloqueado el audio. Toca el botón otra vez y revisa que el móvil no esté en silencio.'
+              : `No se pudo reproducir la voz (${r.error}). Revisa el volumen y que tengas una voz en inglés instalada (Ajustes del móvil › Idioma › Texto a voz).`,
+        );
+      }
+    });
+  };
 
   const download = async () => {
     const json = await exportAll();
@@ -94,22 +112,32 @@ export default function SettingsPage() {
             <option value="en-US">Americano</option>
           </select>
         </label>
-        <label className="stack small">
+        {ttsEngine() === 'browser' && <label className="stack small">
           Voz ({voices.length} disponibles en este dispositivo)
           <select className="input" value={s.voiceURI ?? ''} onChange={(e) => setSetting('voiceURI', e.target.value || null)}>
             <option value="">Automática (la mejor para el acento)</option>
             {voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}</option>)}
           </select>
-        </label>
+        </label>}
+        {ttsEngine() === 'claude' && <p className="small muted">Se usa la voz de Claude. La primera vez puede pedirte permiso.</p>}
+        {ttsEngine() === 'native' && <p className="small muted">Se usa la voz del sistema Android. Si no suena, instala la voz en inglés en Ajustes del móvil › Idioma › Texto a voz.</p>}
         <label className="stack small">
           Velocidad: {s.speechRate.toFixed(2)}
           <input type="range" min={0.6} max={1.2} step={0.05} value={s.speechRate} onChange={(e) => setSetting('speechRate', Number(e.target.value))} />
         </label>
-        <button className="btn" onClick={() => speak('Hello! This is how I sound. Practice a little every day.')}>🔊 Probar voz</button>
+        <button className="btn" onClick={testVoice}>🔊 Probar voz</button>
+        {voiceMsg && <div className="small bad-text">{voiceMsg}</div>}
       </div>
 
       {!IS_ARTIFACT && <div className="card stack">
         <h3>Conversación con IA</h3>
+        {IS_NATIVE && <>
+          <p className="small muted">Dirección del servidor de la IA (tu despliegue en Vercel).</p>
+          <div className="row">
+            <input className="input" inputMode="url" placeholder="https://tu-app.vercel.app" value={apiBase} onChange={(e) => setApiBase(e.target.value)} />
+            <button className="btn primary" onClick={() => { void setSetting('apiBase', apiBase.trim()); setMsg('Servidor guardado.'); }}>Guardar</button>
+          </div>
+        </>}
         <p className="small muted">Si la app está protegida con un código de acceso, escríbelo aquí. Lo da quien administra la app.</p>
         <div className="row">
           <input className="input" placeholder="Código de acceso" value={code} onChange={(e) => setCode(e.target.value)} />
@@ -121,7 +149,7 @@ export default function SettingsPage() {
         <h3>Tus datos</h3>
         {storage.memoryOnly && <p className="small bad-text">Este navegador no permite guardar datos aquí: tu progreso se perderá al cerrar la página. Descarga una copia antes de salir.</p>}
         <p className="small muted">Tu progreso se guarda en este dispositivo. Haz una copia de vez en cuando o para pasarlo a otro dispositivo.</p>
-        <button className="btn" onClick={download}>⬇️ Descargar copia de seguridad</button>
+        {!IS_NATIVE && <button className="btn" onClick={download}>⬇️ Descargar copia de seguridad</button>}
         <label className="btn">
           ⬆️ Restaurar copia
           <input type="file" accept="application/json" hidden onChange={(e) => e.target.files?.[0] && upload(e.target.files[0])} />

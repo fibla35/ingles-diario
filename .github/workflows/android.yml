@@ -1,0 +1,51 @@
+name: APK Android
+
+on:
+  push:
+    branches: [main, apk-android-voz]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Compilar la web para Android
+        run: npm run build:apk
+        env:
+          # Opcional: URL de tu servidor de IA en Vercel (Settings › Variables del repo).
+          VITE_API_BASE: ${{ vars.API_BASE }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - name: Compilar la APK
+        working-directory: android
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+        run: ./gradlew assembleRelease --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ingles-diario-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 30
+      - name: Publicar la APK en Releases (descarga directa desde el móvil)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk ingles-diario-${{ github.run_number }}.apk
+          gh release create "apk-${{ github.run_number }}" ingles-diario-${{ github.run_number }}.apk \
+            --target "${{ github.sha }}" --prerelease \
+            --title "Inglés Diario APK ${{ github.run_number }} (${{ github.ref_name }})" \
+            --notes "APK de prueba compilada desde ${{ github.ref_name }} (${{ github.sha }}). Descárgala desde el móvil e instálala; las nuevas versiones se instalan encima sin perder el progreso."
