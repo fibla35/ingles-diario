@@ -1,5 +1,7 @@
 // Detección de la versión "artefacto" (página publicada en claude.ai) y acceso a sus capacidades.
 export const IS_ARTIFACT = import.meta.env.VITE_TARGET === 'artifact';
+/** App Android (Capacitor): voz y micrófono nativos. */
+export const IS_NATIVE = import.meta.env.VITE_TARGET === 'apk';
 
 /** true cuando IndexedDB no está disponible y los datos solo viven en memoria. */
 export const storage = { memoryOnly: false };
@@ -34,4 +36,9 @@ export interface Dictation {
 
 export interface Downloads {
   save: (f: { filename: string; data: string | Blob }) => Promise<unknown>;
+}
+
+export interface Tts {
+  speak: (text: string, opts?: { rate?: number; language?: string; voice?: string }) => Promise<void>;
+  stop: () => unknown;
 }

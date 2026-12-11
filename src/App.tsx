@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect } from 'react';
 import { db } from './lib/db';
 import { useActiveTime, useNow, useSettings } from './lib/util';
-import { loadVoices } from './lib/speech';
+import { initSpeech } from './lib/speech';
 import { refreshScheduler } from './lib/srs';
 import Today from './pages/Today';
 import Review from './pages/Review';
@@ -49,7 +49,7 @@ export default function App() {
   const loc = useLocation();
   useActiveTime();
   useEffect(() => {
-    void loadVoices();
+    initSpeech();
   }, []);
   useEffect(() => {
     void refreshScheduler();

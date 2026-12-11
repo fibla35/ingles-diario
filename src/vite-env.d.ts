@@ -3,4 +3,5 @@
 
 interface ImportMetaEnv {
   readonly VITE_TARGET?: string;
+  readonly VITE_API_BASE?: string;
 }

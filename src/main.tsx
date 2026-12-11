@@ -1,9 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, MemoryRouter } from 'react-router-dom';
+import { BrowserRouter, HashRouter, MemoryRouter } from 'react-router-dom';
 import { registerSW } from 'virtual:pwa-register';
 import './index.css';
-import { IS_ARTIFACT, idbOverride, storage } from './lib/platform';
+import { IS_ARTIFACT, IS_NATIVE, idbOverride, storage } from './lib/platform';
 
 async function canUseIndexedDB(): Promise<boolean> {
   try {
@@ -40,11 +40,12 @@ async function start() {
       }
       storage.memoryOnly = true;
     }
-  } else {
+  } else if (!IS_NATIVE) {
     registerSW({ immediate: true });
   }
   const { default: App } = await import('./App');
-  const Router = IS_ARTIFACT ? MemoryRouter : BrowserRouter;
+  // En Android, HashRouter mantiene el botón atrás del sistema y funciona con rutas relativas.
+  const Router = IS_ARTIFACT ? MemoryRouter : IS_NATIVE ? HashRouter : BrowserRouter;
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
       <Router>

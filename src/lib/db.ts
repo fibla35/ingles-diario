@@ -112,6 +112,8 @@ export interface Settings {
   speechRate: number;
   accent: 'en-GB' | 'en-US';
   accessCode: string;
+  /** URL del servidor de la IA (solo app Android), p. ej. https://ingles-diario.vercel.app */
+  apiBase: string;
   estimatedWords: number | null;
   dailyGoalMin: number;
 }
@@ -124,6 +126,7 @@ export const DEFAULT_SETTINGS: Settings = {
   speechRate: 0.95,
   accent: 'en-GB',
   accessCode: '',
+  apiBase: import.meta.env.VITE_API_BASE ?? '',
   estimatedWords: null,
   dailyGoalMin: 15,
 };

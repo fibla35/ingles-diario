@@ -24,14 +24,18 @@ function devApi(): Plugin {
   };
 }
 
-const ARTIFACT = process.env.VITE_TARGET === 'artifact';
+const TARGET = process.env.VITE_TARGET;
+const ARTIFACT = TARGET === 'artifact';
+// App Android (Capacitor): rutas relativas y sin service worker (los archivos ya van dentro de la APK).
+const APK = TARGET === 'apk';
+const STATIC = ARTIFACT || APK;
 
 export default defineConfig({
   // Versión "artefacto": página estática con rutas relativas, sin service worker ni API propia.
-  base: ARTIFACT ? './' : '/',
-  resolve: ARTIFACT ? { alias: { 'virtual:pwa-register': '/src/stubs/pwa-register.ts' } } : undefined,
-  build: ARTIFACT ? { outDir: 'dist-artifact' } : undefined,
-  plugins: ARTIFACT ? [react()] : [
+  base: STATIC ? './' : '/',
+  resolve: STATIC ? { alias: { 'virtual:pwa-register': '/src/stubs/pwa-register.ts' } } : undefined,
+  build: ARTIFACT ? { outDir: 'dist-artifact' } : APK ? { outDir: 'dist-apk' } : undefined,
+  plugins: STATIC ? [react()] : [
     react(),
     devApi(),
     VitePWA({

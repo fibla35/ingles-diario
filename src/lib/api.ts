@@ -1,5 +1,5 @@
 import { getSettings } from './db';
-import { IS_ARTIFACT, claudeUse, type SampleFn } from './platform';
+import { IS_ARTIFACT, IS_NATIVE, claudeUse, type SampleFn } from './platform';
 import { OPENING_USER, RETRY_JSON_SPEC, RETRY_SYSTEM, TURN_JSON_SPEC, retryUserMessage, systemPrompt } from './tutorPrompt';
 
 export interface TurnResult {
@@ -18,9 +18,18 @@ export interface RetryResult {
 
 async function post<T>(body: unknown): Promise<T> {
   const s = await getSettings();
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    throw new Error('Estás sin conexión. Las palabras, el repaso y la lectura funcionan igual; la conversación con IA necesita internet.');
+  }
+  let url = '/api/chat';
+  if (IS_NATIVE) {
+    const base = s.apiBase.trim().replace(/\/+$/, '');
+    if (!base) throw new Error('Para conversar con la IA, indica la dirección del servidor en Ajustes.');
+    url = base + '/api/chat';
+  }
   let res: Response;
   try {
-    res = await fetch('/api/chat', {
+    res = await fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-access-code': s.accessCode },
       body: JSON.stringify(body),
