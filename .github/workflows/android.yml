@@ -5,6 +5,9 @@ on:
     branches: [main, apk-android-voz]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -37,3 +40,12 @@ jobs:
           name: ingles-diario-apk
           path: android/app/build/outputs/apk/release/app-release.apk
           retention-days: 30
+      - name: Publicar la APK en Releases (descarga directa desde el móvil)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk ingles-diario-${{ github.run_number }}.apk
+          gh release create "apk-${{ github.run_number }}" ingles-diario-${{ github.run_number }}.apk \
+            --target "${{ github.sha }}" --prerelease \
+            --title "Inglés Diario APK ${{ github.run_number }} (${{ github.ref_name }})" \
+            --notes "APK de prueba compilada desde ${{ github.ref_name }} (${{ github.sha }}). Descárgala desde el móvil e instálala; las nuevas versiones se instalan encima sin perder el progreso."
